@@ -1,0 +1,945 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx — Unified Front Page &amp; Navigation Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Top Application Header -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-12 h-12 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOWQK5vVMm5MJzaFW4UEMeNgNNiqBCX2DXjN8-YUXeayKASSMm5kY_C9mOfFH0YsyiEDBgkPd7P6ok5swciUQtqV8xqSBnke-SDqM6rr16MnIxqnN5AZSM7SH97h_k1Rm4tvQDFViKp0pNH_ekPGHDr1CnNcClgdknNKhzVbZGBC4fPsKFtKPeog6oWBMoXOjuAsfduV_zJIMGokLoSdlxIQ_AgMoqcngFy7rMNAFQdqEJqXaWwb1dBgU" alt="Tata Steel Logo" class="w-full h-full object-cover" data-stitch-original-src="54f2bfedab8d0172===../../uploads/logo-tata-steel-tata-steel-adbb4c.jpg">
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            Tata Steel R&amp;D MaTRIx — Materials Test Intelligence &amp; Research eXchange
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Unified Front Page • All MaTRIx Objectives • Interactive Process Flowchart, Test Request &amp; Heat Linkage
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-ad-user" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Dr. A. Mukherjee (P-48219)</span>
+        </span>
+        <span data-component-id="badge-sys-sync" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">sync</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Plant MIS • LIMS • EQBS • GPMS 2.0</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary Workspace & Module Navigation Bar -->
+  <nav aria-label="MaTRIx Primary Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist">
+        <button type="button" role="tab" aria-selected="true" onclick="switchHubTab(&#39;request&#39;, this)" class="hub-tab px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">1. Test Request &amp; Flowchart</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="switchHubTab(&#39;tracking&#39;, this)" class="hub-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">2. Live Sample Tracking</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="switchHubTab(&#39;results&#39;, this)" class="hub-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">3. Results &amp; Heat Intelligence</span>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <a href="../researcher-guide/ResearcherWorkflowGuide.html" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-sm">Researcher Guide &amp; Prescription</span>
+        </a>
+        <a href="#module-directory" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">apps</span>
+          <span data-design-text-token="label-sm">All 9 MaTRIx Modules</span>
+        </a>
+        <a href="../researcher-dashboard/ResearcherTestingDashboard.html" class="font-label text-label-sm text-light-primary underline">
+          <span data-design-text-token="label-sm">My Testing Queue →</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Tata Steel India R&D & Jamsetji Tata Heritage Banner -->
+    <section aria-label="Tata Steel India R&amp;D Heritage" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+      <div class="lg:col-span-8 relative overflow-hidden rounded-lg border border-light-outline-variant bg-light-primary p-gutter-lg flex flex-col justify-end min-h-36">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyw8aynZxBHccjVs3Muctb8pAQmAfWpSflfhbesRQS3yErCp-wC3S4Ett9ASfFKMhJQtBENA3stHutwHy4IA_SnnO_GYVRB11qloUZ2Xhd_H_Js6gCdeZMjSHUs7G21KpBz7RcNp7NjATxAtvbU92GA1By6-VK-XTnl_YYs1BLNSn2L9p44qPnstWxlmqK0-i0VDHK4ff1HEygZb8e7Gx9g7YbNQZUDNA0VFWrmdhOONQ1li0QHZ4slQ" alt="Tata Steel Jamshedpur Integrated Steel Plant at twilight" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="50ffc2b09c255e91===../../uploads/tsj-1-405999.jpg">
+        <div class="absolute inset-0 bg-light-primary/75" aria-hidden="true"></div>
+        <div class="relative z-10 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container border border-light-outline-variant font-label text-label-sm">
+            Tata Steel India R&amp;D • Jamshedpur • Kalinganagar • Meramandali
+          </span>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary text-balance">
+            Powering Indian &amp; Global Metallurgical Research from Jamshedpur to the World
+          </h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container max-w-prose">
+            Single-entry command center connecting Plant MIS heats, R&amp;D laboratory melts, EQBS equipment booking, LIMS results, and GPMS 2.0 objectives.
+          </p>
+        </div>
+      </div>
+
+      <article class="lg:col-span-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQOUVc_56vYDEP972J_9GAFjKEoixGfR0ahQLg_8tlycP-WnXou1wq0mS2eIJ5HcAaO_fLRp44kyKuTZkuRP2iQ4-YbH6_dJeKrDluNeVwJVn-aD05BIB630SHSiPButX7iOPxuZmXsEYr5f8XIkO4_hmJDqebvjGj0YbAUZOekOdZ11SFG-hV9nqoiWbriAb5ByYVh-6U8vJVYFZVCcecz_ldsAcdkg11AawvogcOuJP7ZdPlegCZB4c" alt="Statue of Founder Jamsetji Tata on weathering steel plinth" class="w-16 h-24 object-cover object-top rounded-sm border border-light-outline-variant" data-stitch-original-src="736fb632d53a5250===../../uploads/jamshedji-tata-weathering-steel-74c53e.png">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrClwBM8rvMmBMN_J8c5OKeSxqNHbuNgDzfD8-m-wQy6TXLRgIncEp0ztEbNE5o9kaxYLu3O4npsvi2KKATbHMN4WfvNkT4XJ9cqc-U7z8cFvCAhbE-qJ2hwB9Hx3J4tgPWXZqu-CvD6aKm2jEHEBpWpPtsUWZD3irdke41S_g3I3H0cIfx19J57Uh8VSoGq4YrX1wevJpZ2eSWPlfvIIsVSr6ME4qFNbWEsQq9t9x8ClDnSej2xdKQ3Wg" alt="Jamsetji Nusserwanji Tata Memorial" class="w-16 h-24 object-cover object-center rounded-sm border border-light-outline-variant" data-stitch-original-src="67108eaf286c1318===../../uploads/tatababa-aaa_7441-38704f.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Homage to Our Founder</span>
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Jamsetji Nusserwanji Tata</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+            Pioneer of Indian steel and scientific inquiry, whose vision built India’s self-reliant R&amp;D foundation for global excellence.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Pictorial Infographic: MaTRIx End-to-End Ecosystem -->
+    <section aria-label="MaTRIx Ecosystem Pictorial Infographic" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface">MaTRIx End-to-End Ecosystem: From Heat Origin to GPMS 2.0 &amp; Structure-Property Intelligence</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-mono-sm">Unified 5-Stage Loop</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm">
+        <div class="rounded-md bg-light-secondary-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#0F2D52"></rect><path d="M11 13h14M11 18h10M11 23h14" stroke="#D7E0F4" stroke-width="2.4" stroke-linecap="round"></path></svg>
+          <div><p class="font-label text-label-sm text-light-on-secondary-container">1. Heat Origin</p><p class="font-body text-body-sm text-light-on-secondary-container">MIS, TRD &amp; Benchmark</p></div>
+        </div>
+        <div class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#B45309"></rect><path d="M18 10l8 15H10l8-15z" fill="#FEF3C7"></path></svg>
+          <div><p class="font-label text-label-sm text-on-warning-container">2. Similarity Gate</p><p class="font-body text-body-sm text-on-warning-container">&gt;95% Reuse / &lt;80% New</p></div>
+        </div>
+        <div class="rounded-md bg-info-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#0369A1"></rect><circle cx="18" cy="18" r="6" stroke="#E0F2FE" stroke-width="2.4"></circle></svg>
+          <div><p class="font-label text-label-sm text-on-info-container">3. EQBS Booking</p><p class="font-body text-body-sm text-on-info-container">PDG, SCG, MCG, PAG, WJG</p></div>
+        </div>
+        <div class="rounded-md bg-light-error-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#BA1A1A"></rect><path d="M12 12h12v12H12z" stroke="#FFDAD6" stroke-width="2.2"></path></svg>
+          <div><p class="font-label text-label-sm text-light-on-error-container">4. LIMS Linkage</p><p class="font-body text-body-sm text-light-on-error-container">Sample → Heat Foreign Key</p></div>
+        </div>
+        <div class="rounded-md bg-success-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#15803D"></rect><path d="M11 18.5l4.5 4.5 9.5-9.5" stroke="#DCFCE7" stroke-width="2.8" stroke-linecap="round"></path></svg>
+          <div><p class="font-label text-label-sm text-on-success-container">5. GPMS 2.0 Insights</p><p class="font-body text-body-sm text-on-success-container">NPD &amp; CCHP Correlation</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL MaTRIx OBJECTIVES & TASK NAVIGATION DIRECTORY -->
+    <section id="module-directory" aria-label="MaTRIx System Objectives and Screen Directory" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">MaTRIx Task &amp; Objective Navigator (All 9 Screens)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Filter by MaTRIx objective or jump directly to any specialized workflow screen</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter modules by objective">
+          <button type="button" onclick="filterModules(&#39;all&#39;, this)" class="mod-filter px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">All (9)</button>
+          <button type="button" onclick="filterModules(&#39;initiate&#39;, this)" class="mod-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-sm">1. Initiate &amp; Book (3)</button>
+          <button type="button" onclick="filterModules(&#39;track&#39;, this)" class="mod-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-sm">2. Track &amp; Trace (3)</button>
+          <button type="button" onclick="filterModules(&#39;analyze&#39;, this)" class="mod-filter px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-sm">3. Intelligence &amp; Labs (3)</button>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-sm">
+        <!-- Pillar 1: Initiate & Book -->
+        <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" data-pillar="initiate" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">science</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">New TRD Heat ID Form</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm">TRD</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Register new R&amp;D lab heats, alloy chemistry wt%, and tolerance bounds.</p>
+          </div>
+        </a>
+
+        <a href="../equipment-booking/EquipmentBookingAndParams.html" data-pillar="initiate" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">precision_manufacturing</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Equipment Booking (EQBS)</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">EQBS</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Reserve PDG, SCG, MCG, PAG, WJG slots &amp; configure test parameters.</p>
+          </div>
+        </a>
+
+        <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" data-pillar="initiate" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">fact_check</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">LIMS Result Entry</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm">LIMS</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Enter lab test outcomes bound immutably to Heat ID &amp; GPMS project.</p>
+          </div>
+        </a>
+
+        <!-- Pillar 2: Track & Trace -->
+        <a href="../researcher-dashboard/ResearcherTestingDashboard.html" data-pillar="track" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">dashboard</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Researcher Dashboard</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">STATUS</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monitor active test requests, sample queue &amp; lab associate updates.</p>
+          </div>
+        </a>
+
+        <a href="../heat-test-ledger/HeatTestLedgerLive.html" data-pillar="track" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">receipt_long</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Date-Wise Heat Test Ledger</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm">LIVE</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Live date-wise &amp; heat-grouped testing log across all R&amp;D and plant labs.</p>
+          </div>
+        </a>
+
+        <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" data-pillar="track" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">account_tree</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Heat-to-Sample Lineage</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">TRACE</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">End-to-end genealogy from Parent Heat ID to every child sample &amp; test.</p>
+          </div>
+        </a>
+
+        <!-- Pillar 3: Intelligence & Labs -->
+        <a href="../test-results-explorer/TestResultsExplorer.html" data-pillar="analyze" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">manage_search</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">5-Way Test Results Explorer</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">QUERY</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Search &amp; compare by Heat, Alloy, Grade, GPMS Project, or Properties.</p>
+          </div>
+        </a>
+
+        <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" data-pillar="analyze" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">analytics</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Chemistry &amp; Property Correlation</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm">INTEL</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Correlate composition, microstructure phases &amp; mechanical performance.</p>
+          </div>
+        </a>
+
+        <a href="../lab-efficiency-dashboard/LabEfficiencyUtilizationDashboard.html" data-pillar="analyze" class="mod-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm flex items-start gap-gutter-sm transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-primary mt-gutter-xs shrink-0" aria-hidden="true">speed</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Lab Efficiency &amp; Utilization</span>
+              <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm">KPI</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Equipment utilization, lab turnaround SLAs &amp; bottleneck analytics.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- TAB 1: SIDE-BY-SIDE INTERACTIVE FLOWCHART + SIMPLIFIED REQUEST -->
+    <section id="tab-request" class="hub-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- LEFT PANE (4 cols): Interactive 6-Stage Process Flowchart -->
+      <aside aria-label="MaTRIx Process Flowchart" class="lg:col-span-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Process Flowchart</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click a stage to focus its form step</p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">6 STAGES</span>
+        </header>
+
+        <div role="button" tabindex="0" data-flow-step="1" onclick="focusFlowStep(1)" class="flow-node rounded-md bg-light-surface-container-lowest border-2 border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">1. AD SSO &amp; Researcher</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm" data-design-text-token="mono-sm">P-48219</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Auto-captured from Tata Steel Active Directory ID.</p>
+        </div>
+
+        <div class="flex justify-center text-light-on-surface-variant" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">arrow_downward</span>
+        </div>
+
+        <div role="button" tabindex="0" data-flow-step="2" onclick="focusFlowStep(2)" class="flow-node rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">2. Sample Source &amp; Heat ID</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm" data-design-text-token="mono-sm">MIS / TRD</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Plant MIS (TSK/TSM/TSJ), R&amp;D Lab (TRD), or Benchmark tentative chemistry.</p>
+        </div>
+
+        <div class="flex justify-center text-light-on-surface-variant" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">arrow_downward</span>
+        </div>
+
+        <div role="button" tabindex="0" data-flow-step="3" onclick="focusFlowStep(3)" class="flow-node rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">3. GPMS 2.0 / CCHP Link</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm" data-design-text-token="mono-sm">PROJECT</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bind GPMS Project ID, Scientific Services CCHP ID, or Fallback Objective.</p>
+        </div>
+
+        <div class="flex justify-center text-light-on-surface-variant" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">arrow_downward</span>
+        </div>
+
+        <div role="button" tabindex="0" data-flow-step="4" onclick="focusFlowStep(4)" class="flow-node rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">4. Prior Test &amp; Alloy Gate</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm" data-design-text-token="mono-sm">CHECK</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">Checks prior tests by peers &amp; similar R&amp;D heats before allowing repeat.</p>
+        </div>
+
+        <div class="flex justify-center text-light-on-surface-variant" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">arrow_downward</span>
+        </div>
+
+        <div role="button" tabindex="0" data-flow-step="5" onclick="focusFlowStep(5)" class="flow-node rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">5. Facility &amp; EQBS Booking</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm" data-design-text-token="mono-sm">EQBS/LIMS</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">Allot R&amp;D/Plant/External labs, pick facility &amp; reserve EQBS slot.</p>
+        </div>
+
+        <div class="flex justify-center text-light-on-surface-variant" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">arrow_downward</span>
+        </div>
+
+        <div role="button" tabindex="0" data-flow-step="6" onclick="focusFlowStep(6)" class="flow-node rounded-md bg-light-secondary-container border border-light-outline-variant hover:border-light-primary p-gutter-sm cursor-pointer transition-colors duration-state-change flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">6. MaTRIx DB Linkage</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm" data-design-text-token="mono-sm">IMMUTABLE</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-secondary-container">Heat ID ↔ Researcher ↔ GPMS/CCHP ↔ LIMS Results.</p>
+        </div>
+      </aside>
+
+      <!-- RIGHT PANE (8 cols): Simplified 2-Card Interactive Request -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- Card 1: Sample Source, Heat ID, GPMS/CCHP & Prior Check -->
+        <article id="ui-card-linkage" class="ui-stage-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">1. Link Sample to Heat ID, Project &amp; Prior Check</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Connect every sample to its Plant MIS Heat ID (TSK/TSM/TSJ) or R&amp;D Laboratory Heat ID (TRD / Benchmark)</p>
+            </div>
+            <span id="hub-heat-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-sm" data-design-text-token="label-sm">Source: R&amp;D Lab (TRD)</span>
+          </header>
+
+          <!-- 2-Path Source Switcher -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Path A: Plant MIS Production Heat ID</span>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" onclick="setHubSource(&#39;TSK&#39;, this)" class="hub-src-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-center hover:border-light-primary">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface">TSK</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Kalinganagar</span>
+                </button>
+                <button type="button" onclick="setHubSource(&#39;TSM&#39;, this)" class="hub-src-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-center hover:border-light-primary">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface">TSM</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Meramandali</span>
+                </button>
+                <button type="button" onclick="setHubSource(&#39;TSJ&#39;, this)" class="hub-src-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-center hover:border-light-primary">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface">TSJ</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Jamshedpur</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Path B: R&amp;D Laboratory Heat ID</span>
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <button type="button" onclick="setHubSource(&#39;TRD_PAST&#39;, this)" class="hub-src-btn rounded-sm border-2 border-light-primary bg-light-secondary-container px-gutter-sm py-gutter-xs text-center">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-secondary-container">TRD Past</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-secondary-container">Existing Melt</span>
+                </button>
+                <button type="button" onclick="setHubSource(&#39;TRD_NEW&#39;, this)" class="hub-src-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-center hover:border-light-primary">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface">+ New Heat</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">New Test Req.</span>
+                </button>
+                <button type="button" onclick="setHubSource(&#39;BENCH&#39;, this)" class="hub-src-btn rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-center hover:border-light-primary">
+                  <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface">Benchmark</span>
+                  <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Tentative Chem.</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Heat ID + GPMS / CCHP Linkage Row -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Selected Heat ID</span>
+              <select id="hub-heat-select" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono text-light-on-surface">
+                <option>TRD-2026-IND-089 (DP980 Lab Melt)</option>
+                <option>TRD-2026-IND-074 (TRIP780 Trial)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">GPMS 2.0 Project ID / Objective</span>
+              <select class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono text-light-on-surface">
+                <option>RD-2026-PA-0412 — Next-Gen AHSS</option>
+                <option>RD-2026-PD-0198 — High-Mn Wear Plate</option>
+                <option>CCHP-2026-SS-0902 — Customer Failure</option>
+                <option>POC / Idea-2026-114 — Pre-Work</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">CCHP / Reference ID (Optional)</span>
+              <input type="text" placeholder="e.g. CCHP-2026-SS-0902" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono text-light-on-surface">
+            </label>
+          </div>
+
+          <!-- Conditional New Heat / Benchmark Chemistry Box -->
+          <div id="hub-chem-panel" hidden class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span id="hub-chem-title" data-design-text-token="label-md" class="font-label text-label-md text-on-warning-container">New TRD Heat Making (New Test Request) — Alloy Composition (wt%)</span>
+              <div class="flex items-center gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-warning-container">CEV &amp; BOUNDS VALIDATED</span>
+                <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="font-label text-label-sm text-on-warning-container underline">Full Tolerance Form →</a>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">Target Grade</span>
+                <input type="text" value="DP980-CR" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-body-sm font-body">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">C (wt%)</span>
+                <input type="text" value="0.140" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-sm font-mono tabular-nums">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">Mn (wt%)</span>
+                <input type="text" value="2.100" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-sm font-mono tabular-nums">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">Si (wt%)</span>
+                <input type="text" value="0.450" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-sm font-mono tabular-nums">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">Cr / Nb (wt%)</span>
+                <input type="text" value="0.30 / 0.03" class="rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-sm font-mono tabular-nums">
+              </label>
+            </div>
+          </div>
+
+          <!-- Inline Prior Test & Similar Alloy Check -->
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-warning" aria-hidden="true">info</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                <strong>Prior Test Check:</strong> Similar alloy <span class="font-mono">TRD-2025-IND-211</span> (91% match) tested by Dr. S. Nair (14 Nov 2025).
+              </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="font-label text-label-sm text-light-primary underline">Inspect Prior Heat Lineage →</a>
+              <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                <input type="checkbox" class="rounded-sm border-light-outline text-light-primary">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Reviewed old data — proceed with repeat</span>
+              </label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: All Test Request Facilities & EQBS Booking -->
+        <article id="ui-card-facility" class="ui-stage-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2. Select R&amp;D Test Facility, Lab Group &amp; EQBS Slot</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All Tata Steel R&amp;D facilities, Plant QA Labs, and External Labs available in one view</p>
+            </div>
+            <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-sm py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm hover:underline" data-design-text-token="mono-sm">Full EQBS Scheduler →</a>
+          </header>
+
+          <!-- 6 Facility Photo Cards -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-sm">
+            <button type="button" onclick="selectFacility(&#39;Gleeble 3800 Thermo-Mechanical Simulator (PDG)&#39;, this)" class="fac-card rounded-md bg-light-secondary-container border-2 border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwqLdpwxd0zSoYhJX833rEagbTPp6q3Zw-DxOdfz45HP5OK5XeLz6fnN69Mm7k9qip6ARgz11UpcX1hwjzBVJZNS_j7URM1n9dg2-cyLvm7NCZrwbdrzqxCX4x7XNyExY1N7nkB7k3m5Y8sHSRJEnTu_Clhkn5Vtld0A85CMLL0csRYW_0kto4mDoXr1sdXBtIr2T1lfAuByQpEv8AVmvYJwks3U7sv0H384ot74j3ThHvdrPvQNaINeisa1Dd" alt="Thermo-mechanical simulator (Gleeble)" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="8bc4106ea9a812bb===../../images/facility_gleeble_3800.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container">Gleeble 3800</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-secondary-container">PDG</span>
+            </button>
+            <button type="button" onclick="selectFacility(&#39;Hot Dip Galvanizing Simulator (SCG)&#39;, this)" class="fac-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBp8RfUyIZu-8qxUF5N0_m1ggu40oxtqf8dM3eZhSJ3kq59DEX1C9tqnSoyKTZPetJbLw6ozVhK8zuxLiPuYKGPAeFOU5a4yiSg5vpukMWmCH-cTCCsIshk-HwOjlH0h7RFJil1fAi74QMbvEEGYQbnFVleR2Au0jqRTD-3Q2oqGftk9RzubkN8aP6-ECY-9ubWbIGThd3rimRQe8NIXfHDKR-qUnZu1s_iYMIsIbKxnUzq2HIBqCKGMKjf0CbOZA" alt="Hot Dip Galvanizing Simulator" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="b7a0f24b22219018===../../images/facility_hot_dip_galv.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Galv. Simulator</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SCG</span>
+            </button>
+            <button type="button" onclick="selectFacility(&#39;Servo-Hydraulic HSR Tensile 50 kN (PAG)&#39;, this)" class="fac-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIl9OAYgnAjmvgjnwRpzm8fDK6badXHgERSq3RQ3Zjjy0jW9mWX_-EywI41Ptr6VEN4FhWKgY7vMR-ZqlllGyeHzpXIWYjt_IJ6puleXN-t8AunJ_TsYynLustJXdt05_T02nvxrYBL26XEGbLGu2u4nEQKKF0k2gRiWToEZb7HTVY3lFI-odK85yEL500FB70eMX8xD1Q5RrqPFgnl1dCGFRt-7HqqHeufyd1ZD2lLIDvjdPKJqOt7WRCRNtPuI0O" alt="Tensile testing facility" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="d00df5fd100e8d9e===../../images/facility_tensile_testing.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Tensile Testing</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PAG</span>
+            </button>
+            <button type="button" onclick="selectFacility(&#39;Hydroforming Press (PAG)&#39;, this)" class="fac-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCC1nyK3OvZcMc0-mhu0MP0fPKSZo4XcJtW-kCFXm4jqZQGz8vhbRcd2qyq_qvlPkZAfgzgLPNWbfDoiitROByxVLP3Q24ERpK3RucNcnm1x3q9Reta75VmpvuDD2c0jE9K0Z_MoqlMjk43rl46W8Nngy79aHHSp8N7nPPqLXZcd1i6q6gNjkwcaVPYhN4krIwzeTvXH-f7fXh3wfnhH8L44uBcM6xcf6-0T5Lnef5R_LV2PNxlNV9FzQSaj1VQ4fLU-Ykwzw" alt="Hydroforming press" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="c1f57c75646f5550===../../images/facility_hydroforming_press.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Hydroforming</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PAG</span>
+            </button>
+            <button type="button" onclick="selectFacility(&#39;Pilot Coating Line (SCG)&#39;, this)" class="fac-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWkb_Q9FNBbNi5TphnXvlFY3wV2ckngkoq7h3b6WIr9sxEFcLmMNiK_GNrVS15oeynP4uUz4tn1dm3zGOlxNw5_DzJdu7C_AqO79fgn6J25LLQogNUTdPjX6DmrlWH9ga4z8ryWpMhGXiXrnlz1EUFFg_JbQ_5I_9wg2a5IJ5Z-Ny0c9g_VQBykp5JTC4F0BS3vZYL1Gxez0didNibR-jwHib9jfvBSB-hYxxk5w7_UtlssCBo7oPba-ede2H7m6w" alt="Pilot coating line" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="cc260a594ff2bb21===../../images/facility_pilot_coating.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Pilot Coating</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SCG</span>
+            </button>
+            <button type="button" onclick="selectFacility(&#39;Electrochemical Impedance Spectroscopy (MCG/SCG)&#39;, this)" class="fac-card rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-xs text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMjoqWnNIt0nqUDZudJsMCjMSorPLTMNm6zK949Et4eYpynSY--f6LomBOUNOH3x8JZXcZ0aDcz2orxfZhDd4N7QDEydNksPFCnxV_WjjIxceeeLjCn8Mx4agX4ujoxF95-HxeSTR5_M8vgdtdXYMK-2uG3-Nxmgw2wF0EN9Gcn7KKFuPInS1WFnUsC_B800ZKVA7vd_F7evorLUcAsQnhW8lTId3uvPSx0LgEFB93KMn4t1xXDnYN7HIU1QoS9Q" alt="Electrochemical Impedance Spectroscopy" class="w-full h-20 object-cover rounded-sm" data-stitch-original-src="055c298473911ecc===../../images/facility_eis_corrosion.jpg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">EIS Corrosion</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MCG / SCG</span>
+            </button>
+          </div>
+
+          <!-- Lab Groups + Selected Equipment + EQBS Slot -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Labs (Multi-Select)</span>
+              <div class="flex flex-wrap gap-gutter-sm text-body-sm">
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" checked class="rounded-sm"><span>PDG</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded-sm"><span>SCG</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" checked class="rounded-sm"><span>MCG</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded-sm"><span>PAG</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded-sm"><span>WJG</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded-sm"><span>Plant QA</span></label>
+                <label class="inline-flex items-center gap-gutter-xs"><input type="checkbox" class="rounded-sm"><span>External</span></label>
+              </div>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Selected Test Equipment</span>
+              <input id="hub-selected-equip" type="text" value="Gleeble 3800 Thermo-Mechanical Simulator (PDG)" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-body text-light-on-surface">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">EQBS Available Slot</span>
+              <input type="text" value="28-Dec-2026 • 10:00–13:00 IST" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono tabular-nums text-light-on-surface">
+            </label>
+          </div>
+
+          <footer class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <span id="hub-submit-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              Auto-links Sample ID ↔ Heat ID ↔ Researcher P-48219 ↔ GPMS/CCHP ↔ EQBS/LIMS
+            </span>
+            <button type="button" onclick="submitHubRequest()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Test Request &amp; Book EQBS</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 2: LIVE SAMPLE TRACKING & HEAT LEDGER -->
+    <section id="tab-tracking" hidden class="hub-panel rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Live Date-Wise Sample Tracking (Linked to Heat ID)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tick when done to mark completion; every sample remains bound to its Plant MIS or R&amp;D Heat ID</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" class="font-label text-label-sm text-light-primary underline">Enter LIMS Results →</a>
+          <a href="../heat-test-ledger/HeatTestLedgerLive.html" class="font-label text-label-sm text-light-primary underline">Open Full Heat-Grouped Ledger →</a>
+        </div>
+      </header>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Done</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Date</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Sample ID</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Heat ID (Source)</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Facility &amp; Test</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant text-body-sm">
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><input type="checkbox" onchange="toggleRowStatus(this)" class="rounded-sm"></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">25 Dec 2026</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-primary">SMP-2026-TRD-0115</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">TRD-2026-IND-090 (R&amp;D)</td>
+              <td class="py-gutter-sm px-gutter-sm">Induction Melt (50 kg) + Spark OES</td>
+              <td class="py-gutter-sm px-gutter-sm"><span class="row-status px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending</span></td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><input type="checkbox" checked onchange="toggleRowStatus(this)" class="rounded-sm"></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">21 Dec 2026</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-primary">SMP-2026-TSK-0419C</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">TSK-H26-8841 (Plant MIS)</td>
+              <td class="py-gutter-sm px-gutter-sm">PDG Gleeble 3800 (25°C/s CCT)</td>
+              <td class="py-gutter-sm px-gutter-sm"><span class="row-status px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Done</span></td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><input type="checkbox" checked onchange="toggleRowStatus(this)" class="rounded-sm"></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">12 Dec 2026</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-primary">SMP-2026-TSM-0095</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">TSM-H26-3318 (Plant MIS)</td>
+              <td class="py-gutter-sm px-gutter-sm">PAG HSR 50 kN (CCHP-2026-SS-0902)</td>
+              <td class="py-gutter-sm px-gutter-sm"><span class="row-status px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Done</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: TEST RESULTS & HEAT INTELLIGENCE -->
+    <section id="tab-results" hidden class="hub-panel rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Unified Test Results &amp; Heat Correlation</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Results passed from LIMS grouped by Heat ID, Grade, Alloy, GPMS Project, or Microstructure</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="font-label text-label-sm text-light-primary underline">Open Correlation Charts →</a>
+          <a href="../test-results-explorer/TestResultsExplorer.html" class="font-label text-label-sm text-light-primary underline">Open 5-Way Test Results Explorer →</a>
+        </div>
+      </header>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Heat ID &amp; Grade</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Chemistry (wt%)</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Microstructure</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Mechanical Properties</th>
+              <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">GPMS / CCHP</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant text-body-sm">
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><span class="block font-mono text-mono-sm text-light-primary">TSK-H26-8841</span><span class="block font-label text-label-sm">DP980-CR (Plant MIS)</span></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">0.142C · 2.11Mn · 0.44Si</td>
+              <td class="py-gutter-sm px-gutter-sm">62% Ferrite + 31% Martensite + 7% Bainite</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-on-success-container tabular-nums">YS 642 · UTS 994 MPa · El 14.8%</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">RD-2026-PA-0412</td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><span class="block font-mono text-mono-sm text-light-primary">TRD-2026-IND-090</span><span class="block font-label text-label-sm">DP980-CR (R&amp;D Lab)</span></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">0.138C · 2.09Mn · 0.46Si</td>
+              <td class="py-gutter-sm px-gutter-sm">61% Ferrite + 33% Martensite + 6% Bainite</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-on-success-container tabular-nums">CEV 0.562 · YS 635 · UTS 988 MPa</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">POC Idea-2026-114</td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-sm"><span class="block font-mono text-mono-sm text-light-primary">TRD-2026-BNCH-014</span><span class="block font-label text-label-sm">Competitor DP980-eq</span></td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm tabular-nums">0.145C · 2.14Mn · 0.42Si</td>
+              <td class="py-gutter-sm px-gutter-sm">59% Ferrite + 35% Martensite + 6% Bainite</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-on-success-container tabular-nums">YS 655 · UTS 1018 MPa · El 14.1%</td>
+              <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">Benchmark</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Heritage Footer Strip -->
+    <footer class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrClwBM8rvMmBMN_J8c5OKeSxqNHbuNgDzfD8-m-wQy6TXLRgIncEp0ztEbNE5o9kaxYLu3O4npsvi2KKATbHMN4WfvNkT4XJ9cqc-U7z8cFvCAhbE-qJ2hwB9Hx3J4tgPWXZqu-CvD6aKm2jEHEBpWpPtsUWZD3irdke41S_g3I3H0cIfx19J57Uh8VSoGq4YrX1wevJpZ2eSWPlfvIIsVSr6ME4qFNbWEsQq9t9x8ClDnSej2xdKQ3Wg" alt="Jamsetji Nusserwanji Tata Memorial at Jamshedpur" class="w-16 h-12 object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="67108eaf286c1318===../../uploads/tatababa-aaa_7441-38704f.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">
+            In Homage to Jamsetji Nusserwanji Tata (1839–1904)
+          </span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Tata Steel India R&amp;D • Advancing Metallurgical Science for India and Global Research
+          </span>
+        </div>
+      </div>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+        MaTRIx • TATA STEEL R&amp;D
+      </span>
+    </footer>
+
+  </main>
+
+  <script>
+    function switchHubTab(tabId, btn) {
+      document.querySelectorAll('.hub-panel').forEach(function (el) {
+        el.hidden = (el.id !== 'tab-' + tabId);
+      });
+      document.querySelectorAll('.hub-tab').forEach(function (el) {
+        var active = el === btn;
+        el.setAttribute('aria-selected', active ? 'true' : 'false');
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('text-light-on-secondary-container', active);
+        el.classList.toggle('text-light-on-surface-variant', !active);
+      });
+    }
+
+    function filterModules(pillar, btn) {
+      document.querySelectorAll('.mod-filter').forEach(function (el) {
+        var active = el === btn;
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('text-light-on-secondary-container', active);
+        el.classList.toggle('bg-light-surface-container-low', !active);
+        el.classList.toggle('text-light-on-surface-variant', !active);
+      });
+      document.querySelectorAll('.mod-card').forEach(function (card) {
+        var match = (pillar === 'all') || (card.getAttribute('data-pillar') === pillar);
+        card.hidden = !match;
+      });
+    }
+
+    function focusFlowStep(step) {
+      document.querySelectorAll('.flow-node').forEach(function (el) {
+        var active = Number(el.getAttribute('data-flow-step')) === step;
+        el.classList.toggle('border-2', active);
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+      });
+      var card1 = document.getElementById('ui-card-linkage');
+      var card2 = document.getElementById('ui-card-facility');
+      var focusCard1 = step >= 2 && step <= 4;
+      var focusCard2 = step >= 5;
+      card1.classList.toggle('border-2', focusCard1);
+      card1.classList.toggle('border-light-primary', focusCard1);
+      card1.classList.toggle('border', !focusCard1);
+      card1.classList.toggle('border-light-outline-variant', !focusCard1);
+      card2.classList.toggle('border-2', focusCard2);
+      card2.classList.toggle('border-light-primary', focusCard2);
+      card2.classList.toggle('border', !focusCard2);
+      card2.classList.toggle('border-light-outline-variant', !focusCard2);
+    }
+
+    function setHubSource(src, btn) {
+      document.querySelectorAll('.hub-src-btn').forEach(function (el) {
+        var active = el === btn;
+        el.classList.toggle('border-2', active);
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+        el.classList.toggle('bg-light-surface-container-lowest', !active);
+      });
+
+      var select = document.getElementById('hub-heat-select');
+      var badge = document.getElementById('hub-heat-badge');
+      var chemPanel = document.getElementById('hub-chem-panel');
+      var chemTitle = document.getElementById('hub-chem-title');
+
+      if (src === 'TRD_NEW') {
+        badge.textContent = 'Source: New R&D Heat (New Test)';
+        select.innerHTML = '<option>+ New TRD Heat ID Creation Request</option>';
+        chemTitle.textContent = 'New TRD Heat Making (New Test Request) — Full Alloy Composition (wt%)';
+        chemPanel.hidden = false;
+      } else if (src === 'BENCH') {
+        badge.textContent = 'Source: Benchmark / Competitor R&D Heat';
+        select.innerHTML = '<option>TRD-2026-BNCH-014 (New R&D Heat — Tentative)</option>';
+        chemTitle.textContent = 'Benchmark / Competitor Sample — Tentative Alloy Chemistry & Grade (Updated Post-OES)';
+        chemPanel.hidden = false;
+      } else if (src === 'TRD_PAST') {
+        badge.textContent = 'Source: R&D Lab (TRD)';
+        select.innerHTML = '<option>TRD-2026-IND-089 (DP980 Lab Melt)</option><option>TRD-2026-IND-074 (TRIP780 Trial)</option>';
+        chemPanel.hidden = true;
+      } else {
+        badge.textContent = 'Source: ' + src + ' Plant MIS';
+        select.innerHTML = '<option>' + src + '-H26-8841 (IF-Steel Coil)</option><option>' + src + '-H26-8819 (AHSS DP600)</option><option>' + src + '-H26-8790 (High-Strength Plate)</option>';
+        chemPanel.hidden = true;
+      }
+      focusFlowStep(2);
+    }
+
+    function selectFacility(name, btn) {
+      document.getElementById('hub-selected-equip').value = name;
+      document.querySelectorAll('.fac-card').forEach(function (el) {
+        var active = el === btn;
+        el.classList.toggle('border-2', active);
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+        el.classList.toggle('bg-light-surface-container-low', !active);
+      });
+      focusFlowStep(5);
+    }
+
+    function toggleRowStatus(cb) {
+      var badge = cb.closest('tr').querySelector('.row-status');
+      if (cb.checked) {
+        badge.textContent = 'Done';
+        badge.className = 'row-status px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      } else {
+        badge.textContent = 'Pending';
+        badge.className = 'row-status px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm';
+      }
+    }
+
+    function submitHubRequest() {
+      document.getElementById('hub-submit-status').innerHTML = '<strong class="text-on-success-container">Submitted!</strong> EQBS #99420 booked &amp; linked to Heat ID.';
+      focusFlowStep(6);
+    }
+  </script>
+
+
+</body></html>

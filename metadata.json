@@ -1,0 +1,6 @@
+{
+  "name": "MaTRIx — Tata Steel R&D Materials Test Intelligence",
+  "description": "Unified metallurgical R&D platform connecting Plant MIS heats, TRD lab melts, EQBS equipment booking, LIMS results, lineage traceability, correlation intelligence, and lab utilization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

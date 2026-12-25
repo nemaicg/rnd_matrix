@@ -1,0 +1,455 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx — Date-Wise Test Ledger &amp; Heat-Grouped Data</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Shared App Header -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center justify-center p-gutter-sm rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">checklist</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            Tata Steel R&amp;D MaTRIx — Date-Wise Test Ledger &amp; Heat-Grouped Data
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Chronological Test Request Checklist (Tick When Done) • Live Test Data Arranged by Heat No.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-live-count" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">task_alt</span>
+          <span id="done-counter-badge" data-design-text-token="label-sm" class="font-label text-label-sm">5 / 8 Tests Done</span>
+        </span>
+        <span data-component-id="badge-lims-sync" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">sync</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Live MaTRIx Sync</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Unified MaTRIx Module Nav -->
+  <nav aria-label="MaTRIx Workflow Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-gutter-sm">
+      <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">1. Request &amp; Flowchart</span>
+      </a>
+      <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">2. New TRD Heat ID</span>
+      </a>
+      <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">3. Equipment &amp; EQBS</span>
+      </a>
+      <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">4. LIMS Result Entry</span>
+      </a>
+      <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">5. Heat-Sample Lineage</span>
+      </a>
+      <a href="../researcher-dashboard/ResearcherTestingDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">6. Researcher Dashboard</span>
+      </a>
+      <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">7. Heat Correlation</span>
+      </a>
+      <a href="../lab-efficiency-dashboard/LabEfficiencyUtilizationDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">8. Lab Efficiency</span>
+      </a>
+      <a href="HeatTestLedgerLive.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+        <span data-design-text-token="label-md">9. Date-Wise &amp; Heat Ledger</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Pictorial Infographic: Date-Wise Queue -> Done Tick -> Heat-Grouped Ledger -->
+    <section aria-label="Live Ledger Sync Infographic" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface">Live Test Ledger Sync: Chronological Tick → Instant Heat-No. Grouping</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-mono-sm">Real-Time State Sync</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm">
+        <div class="rounded-md bg-info-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#0369A1"></rect>
+            <rect x="10" y="11" width="16" height="14" rx="2" stroke="#E0F2FE" stroke-width="2"></rect>
+            <path d="M10 16h16M15 9v4M21 9v4" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-info-container">1. Date-Wise Queue</p>
+            <p class="font-body text-body-sm text-on-info-container">Newest requests ordered by date</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#B45309"></rect>
+            <path d="M11 18.5l4.5 4.5 9.5-9.5" stroke="#FEF3C7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-warning-container">2. Done Verification</p>
+            <p class="font-body text-body-sm text-on-warning-container">Tick stamps completion time</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-success-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#15803D"></rect>
+            <path d="M11 13h14M11 18h14M11 23h9" stroke="#DCFCE7" stroke-width="2.4" stroke-linecap="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-success-container">3. Heat-Grouped Ledger</p>
+            <p class="font-body text-body-sm text-on-success-container">All results rolled up per Heat ID</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section aria-label="Filter Date-Wise and Heat Data" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <button type="button" onclick="filterHeat(&#39;ALL&#39;, this)" class="heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+          <span data-design-text-token="label-sm">All Heats (4)</span>
+        </button>
+        <button type="button" onclick="filterHeat(&#39;TSK-H26-8841&#39;, this)" class="heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">TSK-H26-8841</span>
+        </button>
+        <button type="button" onclick="filterHeat(&#39;TRD-2026-IND-090&#39;, this)" class="heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">TRD-2026-IND-090</span>
+        </button>
+        <button type="button" onclick="filterHeat(&#39;TSJ-H26-5104&#39;, this)" class="heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">TSJ-H26-5104</span>
+        </button>
+        <button type="button" onclick="filterHeat(&#39;TSM-H26-3318&#39;, this)" class="heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">TSM-H26-3318</span>
+        </button>
+      </div>
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tick any request below when done to update the Heat-grouped data live</span>
+    </section>
+
+    <!-- Section 1: Date-Wise List of All Test Requests (with Done Tick) -->
+    <section aria-label="Date-Wise List of All Test Requests" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="pb-gutter-sm border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">1. Date-Wise List of All Test Requests (Tick When Done)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sorted newest-first by request date; ticking a row marks it Done with timestamp and syncs to the Heat No. ledger</p>
+        </div>
+        <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Chronological View</span>
+      </header>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Done</span></th>
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Request Date</span></th>
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Sample ID</span></th>
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Heat No.</span></th>
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Test &amp; Equipment</span></th>
+              <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Completion Stamp</span></th>
+            </tr>
+          </thead>
+          <tbody id="datewise-tbody" class="divide-y divide-light-outline-variant text-body-sm">
+            <!-- Populated by script for live sync -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 2: All Test Data Arranged as per Heat No. (Live Grouped View) -->
+    <section aria-label="Test Data Arranged by Heat Number" class="flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2. All Test Data Arranged by Heat No. (Live View)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Every test request and its measured LIMS result grouped under its parent Heat No.</p>
+        </div>
+      </header>
+
+      <div id="heat-groups-container" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+        <!-- Populated by script for live sync -->
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    var requests = [
+      { id: 'SMP-2026-TRD-0115', date: '25 Dec 2026', heat: 'TRD-2026-IND-090', src: 'TRD', grade: 'New DP980 Lab Melt', test: 'Induction Melt (50 kg) + Spark OES', result: 'Awaiting Cast Chemistry', done: false, doneAt: 'Pending' },
+      { id: 'SMP-2026-TSK-0419D', date: '24 Dec 2026', heat: 'TSK-H26-8841', src: 'TSK', grade: 'AHSS DP980 Coil', test: 'WJG Fronius TIG (HAZ Weld)', result: 'YS 610 / UTS 948 MPa • HV 295', done: false, doneAt: 'Pending' },
+      { id: 'SMP-2026-TSJ-0294', date: '22 Dec 2026', heat: 'TSJ-H26-5104', src: 'TSJ', grade: 'IF-HS Auto Sheet', test: 'SCG Cyclic Salt Spray (480 h)', result: 'In Chamber (360/480 h)', done: false, doneAt: 'Pending' },
+      { id: 'SMP-2026-TSK-0419C', date: '21 Dec 2026', heat: 'TSK-H26-8841', src: 'TSK', grade: 'AHSS DP980 Coil', test: 'PDG Gleeble 3800 (25°C/s CCT)', result: 'Ac1 728°C • UTS 1012 MPa', done: true, doneAt: 'Done • 23 Dec, 16:40' },
+      { id: 'SMP-2026-TSK-0419A', date: '19 Dec 2026', heat: 'TSK-H26-8841', src: 'TSK', grade: 'AHSS DP980 Coil', test: 'TSK QA Tensile + MCG Spark OES', result: 'YS 642 / UTS 994 MPa • El 14.8%', done: true, doneAt: 'Done • 20 Dec, 11:15' },
+      { id: 'SMP-2026-TRD-0112', date: '17 Dec 2026', heat: 'TRD-2026-IND-090', src: 'TRD', grade: 'New DP980 Lab Melt', test: 'Target Chemistry & CEV Check', result: 'CEV 0.562 • Bounds Valid', done: true, doneAt: 'Done • 17 Dec, 15:05' },
+      { id: 'SMP-2026-TSJ-0288', date: '15 Dec 2026', heat: 'TSJ-H26-5104', src: 'TSJ', grade: 'IF-HS Auto Sheet', test: 'TSJ QA Tensile & r-bar Value', result: 'YS 168 / UTS 312 MPa • El 38.2%', done: true, doneAt: 'Done • 16 Dec, 14:30' },
+      { id: 'SMP-2026-TSM-0095', date: '12 Dec 2026', heat: 'TSM-H26-3318', src: 'TSM', grade: 'Wear Plate (CMP-902)', test: 'PAG HSR 50 kN + IIT Madras', result: 'UTS 1030 MPa • 84% Match', done: true, doneAt: 'Done • 14 Dec, 17:50' }
+    ];
+
+    var activeHeatFilter = 'ALL';
+
+    function toggleDone(idx) {
+      requests[idx].done = !requests[idx].done;
+      requests[idx].doneAt = requests[idx].done ? 'Done • 25 Dec, Now' : 'Pending';
+      renderAll();
+    }
+
+    function filterHeat(heat, btn) {
+      activeHeatFilter = heat;
+      document.querySelectorAll('.heat-filter').forEach(function (b) {
+        b.className = 'heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm';
+      });
+      if (btn) {
+        btn.className = 'heat-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm';
+      }
+      renderAll();
+    }
+
+    function renderAll() {
+      var doneCount = requests.filter(function (r) { return r.done; }).length;
+      document.getElementById('done-counter-badge').textContent = doneCount + ' / ' + requests.length + ' Tests Done';
+
+      // 1. Render Date-Wise Table
+      var tbody = document.getElementById('datewise-tbody');
+      tbody.innerHTML = '';
+      requests.forEach(function (r, idx) {
+        if (activeHeatFilter !== 'ALL' && r.heat !== activeHeatFilter) return;
+        var tr = document.createElement('tr');
+        tr.className = r.done ? 'bg-light-surface-container-low' : 'bg-light-surface-container-lowest';
+        tr.innerHTML =
+          '<td class="py-gutter-sm px-gutter-sm"><input type="checkbox" ' + (r.done ? 'checked' : '') + ' onchange="toggleDone(' + idx + ')" aria-label="Mark ' + r.id + ' as done" class="rounded-sm border-light-outline text-success focus:ring-success cursor-pointer"></td>' +
+          '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-on-surface-variant">' + r.date + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-primary">' + r.id + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-on-surface">' + r.heat + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm text-light-on-surface">' + r.test + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm">' +
+            (r.done
+              ? '<span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">' + r.doneAt + '</span>'
+              : '<span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending</span>') +
+          '</td>';
+        tbody.appendChild(tr);
+      });
+
+      // 2. Group by Heat No.
+      var groups = {};
+      requests.forEach(function (r) {
+        if (activeHeatFilter !== 'ALL' && r.heat !== activeHeatFilter) return;
+        if (!groups[r.heat]) groups[r.heat] = { heat: r.heat, src: r.src, grade: r.grade, items: [] };
+        groups[r.heat].items.push(r);
+      });
+
+      var container = document.getElementById('heat-groups-container');
+      container.innerHTML = '';
+      Object.keys(groups).forEach(function (heatKey) {
+        var g = groups[heatKey];
+        var gDone = g.items.filter(function (x) { return x.done; }).length;
+        var card = document.createElement('article');
+        card.className = 'rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm';
+
+        var rowsHtml = g.items.map(function (item) {
+          return '<tr class="border-t border-light-outline-variant">' +
+            '<td class="py-gutter-xs pr-gutter-sm font-mono text-mono-sm text-light-on-surface-variant">' + item.date + '</td>' +
+            '<td class="py-gutter-xs px-gutter-sm font-mono text-mono-sm text-light-primary">' + item.id + '</td>' +
+            '<td class="py-gutter-xs px-gutter-sm text-light-on-surface">' + item.test + '</td>' +
+            '<td class="py-gutter-xs px-gutter-sm font-mono text-mono-sm text-light-on-surface">' + item.result + '</td>' +
+            '<td class="py-gutter-xs pl-gutter-sm text-right">' +
+              (item.done
+                ? '<span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Done</span>'
+                : '<span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">Pending</span>') +
+            '</td>' +
+          '</tr>';
+        }).join('');
+
+        card.innerHTML =
+          '<header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">' +
+            '<div>' +
+              '<div class="flex items-center gap-gutter-xs">' +
+                '<span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">' + g.src + '</span>' +
+                '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">' + g.heat + '</h3>' +
+              '</div>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + g.grade + '</p>' +
+            '</div>' +
+            '<span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm">' + gDone + ' / ' + g.items.length + ' Done</span>' +
+          '</header>' +
+          '<div class="overflow-x-auto">' +
+            '<table class="w-full text-left border-collapse text-body-sm">' +
+              '<thead><tr class="text-light-on-surface-variant">' +
+                '<th class="py-gutter-xs pr-gutter-sm font-label text-label-sm">Date</th>' +
+                '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Sample</th>' +
+                '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Test</th>' +
+                '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Test Data</th>' +
+                '<th class="py-gutter-xs pl-gutter-sm text-right font-label text-label-sm">Status</th>' +
+              '</tr></thead>' +
+              '<tbody>' + rowsHtml + '</tbody>' +
+            '</table>' +
+          '</div>';
+        container.appendChild(card);
+      });
+    }
+
+    renderAll();
+  </script>
+
+
+</body></html>

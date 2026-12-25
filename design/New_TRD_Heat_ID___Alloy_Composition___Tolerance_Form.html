@@ -1,0 +1,534 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New TRD Heat ID — Alloy Composition &amp; Tolerance Form</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Top Application Header (Task Flow Contextual Shell) -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../matrix-front-page/MaTRIxFrontPage.html" aria-label="Back to Testing Request" class="inline-flex items-center justify-center p-gutter-sm rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant hover:bg-light-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            New TRD Heat ID — Alloy Composition &amp; Tolerance Form
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Tata Steel R&amp;D Laboratory (TRD) • New Heat Making Logged as a New Test Request (Full Alloy Composition Required)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-ad-live" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AD SSO: Dr. Anirban Mukherjee (P-48219)</span>
+        </span>
+        <span data-component-id="badge-heat-draft" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">science</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Proposed ID: TRD-2026-IND-090</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Unified MaTRIx Module Nav -->
+  <nav aria-label="MaTRIx Workflow Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-gutter-sm">
+      <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">1. Request &amp; Flowchart</span>
+      </a>
+      <a href="NewTrdHeatIdForm.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+        <span data-design-text-token="label-md">2. New TRD Heat ID</span>
+      </a>
+      <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">3. Equipment &amp; EQBS</span>
+      </a>
+      <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">4. LIMS Result Entry</span>
+      </a>
+      <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">5. Heat-Sample Lineage</span>
+      </a>
+      <a href="../researcher-guide/ResearcherWorkflowGuide.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Researcher Guide</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Focused Form Container -->
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Pictorial Infographic: TRD Melt-to-Heat-ID Lifecycle -->
+    <section aria-label="TRD Melt-to-Heat-ID Lifecycle Infographic" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface">TRD New Heat Lifecycle: From Target Alloy to Verified MaTRIx Heat ID</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">5-Stage Melt Traceability</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-sm items-center">
+        <div class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#B45309"></rect>
+            <path d="M18 8C15 13 12 15.5 12 20a6 6 0 0012 0c0-3.2-1.8-5.7-3.5-7.8-.4 1.6-1.3 2.5-2.5 2.8.5-2.3.4-4.7 0-7z" fill="#FEF3C7"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-warning-container">1. Alloy Design</p>
+            <p class="font-body text-body-sm text-on-warning-container">C, Mn, Si, Nb &amp; CEV bounds</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-light-error-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#BA1A1A"></rect>
+            <path d="M10 14h16l-2 12H12l-2-12z" fill="#FFDAD6"></path>
+            <path d="M14 10h8v4h-8z" fill="#FFFFFF"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-light-on-error-container">2. Vacuum Melt</p>
+            <p class="font-body text-body-sm text-light-on-error-container">1750°C Induction Cast</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-info-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#0369A1"></rect>
+            <circle cx="18" cy="18" r="7" stroke="#E0F2FE" stroke-width="2.5"></circle>
+            <path d="M18 11v4M18 21v4M11 18h4M21 18h4" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-info-container">3. Spark OES</p>
+            <p class="font-body text-body-sm text-on-info-container">Post-cast wt% check</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-light-secondary-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#0F2D52"></rect>
+            <path d="M11 13h14M11 18h10M11 23h14" stroke="#D7E0F4" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-light-on-secondary-container">4. TRD Heat ID</p>
+            <p class="font-body text-body-sm text-light-on-secondary-container">TRD-2026-IND-090 locked</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-success-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-9 h-9 shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="#15803D"></rect>
+            <path d="M11 18.5l4.5 4.5 9.5-9.5" stroke="#DCFCE7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-success-container">5. MaTRIx Sync</p>
+            <p class="font-body text-body-sm text-on-success-container">Ready for EQBS &amp; LIMS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Submission Confirmation Banner (Hidden until Submit) -->
+    <div id="submit-banner" hidden role="status" class="rounded-lg bg-success-container text-on-success-container border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">check_circle</span>
+        <div>
+          <p data-design-text-token="label-lg" class="font-label text-label-lg">New TRD Heat ID Request Logged: <span class="font-mono">REQ-TRD-2026-090</span></p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm">Routed to R&amp;D Melting In-Charge &amp; MCG Spark OES Lab for post-cast chemistry verification.</p>
+        </div>
+      </div>
+      <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-on-success-container font-mono text-mono-sm" data-design-text-token="mono-sm">LINKED TO MATIRX DB</span>
+    </div>
+
+    <!-- Top Grid: Melt Context + Live Metallurgical Summary -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Section 1: Melt & Process Context (8 cols) -->
+      <section aria-label="TRD Melt Parameters" class="lg:col-span-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">local_fire_department</span>
+            <div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">1. Pilot Melt &amp; Project Context</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Specify R&amp;D casting facility, batch weight, and GPMS 2.0 linkage</p>
+            </div>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">SOURCE: TRD</span>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">R&amp;D Melting / Casting Facility</span>
+            <select class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Induction Melting Furnace (25–100 kg, Vacuum/Inert, 1750°C)</option>
+              <option>Vacuum Degassing / Melting Unit (10⁻⁵ mbar)</option>
+              <option>R&amp;D Pilot Steel Casting Facility (New)</option>
+              <option>R&amp;D Pilot Steel Casting Facility (Legacy)</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Target Steel Grade / Family</span>
+            <input type="text" value="Experimental AHSS DP980 (Nb-Microalloyed)" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-body text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Target Melt Weight (kg)</span>
+            <input type="number" value="50" min="5" max="500" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono tabular-nums text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">GPMS 2.0 Project ID / Objective Ref</span>
+            <input type="text" value="RD-2026-PA-0412 — Next-Gen AHSS Crashworthiness" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md font-mono text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+      </section>
+
+      <!-- Section 2: Live Metallurgical Summary (4 cols) -->
+      <aside aria-label="Calculated Chemistry Indices" class="lg:col-span-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Calculated Indices</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">All Bounds Valid</span>
+        </header>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Carbon Eq. (CEV)</span>
+            <span id="cev-value" data-design-text-token="headline-md" class="font-mono text-headline-md tabular-nums text-light-primary">0.562</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IIW Formula</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Total Alloying</span>
+            <span id="total-alloy-value" data-design-text-token="headline-md" class="font-mono text-headline-md tabular-nums text-light-on-surface">3.17%</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fe Balance ~96.8%</span>
+          </div>
+        </div>
+
+        <div class="rounded-md bg-info-container text-on-info-container p-gutter-sm flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">analytics</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm">
+            Post-cast ingot will auto-schedule <strong>Spark OES Chemical Analysis (MCG)</strong> to verify actual wt% against Min/Max limits.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Section 3: Target Alloy Composition & Permissible Tolerance Matrix -->
+    <section aria-label="Target Alloy Composition Matrix" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2. Full Alloy Composition &amp; Permissible Tolerance Range (wt%)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Heat not yet cast (logged as a New Test): Researcher must provide all alloy elements. Rule: Min ≤ Target Aim ≤ Max.</p>
+        </div>
+        <button type="button" onclick="addElementRow()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Add Microalloy Element</span>
+        </button>
+      </header>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Element</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Target Aim (wt%)</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Min Permissible (wt%)</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Max Permissible (wt%)</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Tolerance Band</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Validation</span></th>
+            </tr>
+          </thead>
+          <tbody id="chemistry-tbody" class="font-mono text-mono-md tabular-nums divide-y divide-light-outline-variant">
+            <tr data-el="C">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">C (Carbon)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.140" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.120" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.160" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.020%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="Mn">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Mn (Manganese)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="2.100" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="1.950" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="2.250" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.150%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="Si">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Si (Silicon)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.450" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.400" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.500" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.050%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="Cr">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Cr (Chromium)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.300" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.250" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.350" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.050%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="Mo">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Mo (Molybdenum)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.120" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.100" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.01" value="0.150" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.025%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="Nb">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Nb (Niobium)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.030" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.020" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.040" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.010%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="S">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">S (Sulfur max)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.005" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.000" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.008" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">≤0.008%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+            <tr data-el="P">
+              <td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">P (Phosphorus max)</td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.010" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.000" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md"><input type="number" step="0.001" value="0.015" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>
+              <td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">≤0.015%</td>
+              <td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Footer Actions -->
+      <footer class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          Approved Heat IDs are immediately indexed in MaTRIx for downstream LIMS &amp; EQBS sample allocation.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../matrix-front-page/MaTRIxFrontPage.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Cancel</span>
+          </a>
+          <button type="button" onclick="submitNewHeat()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container hover:bg-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit New TRD Heat ID Request</span>
+          </button>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    function recalcChemistry() {
+      var rows = document.querySelectorAll('#chemistry-tbody tr');
+      var vals = {};
+      var total = 0;
+
+      rows.forEach(function (row) {
+        var el = row.getAttribute('data-el');
+        var t = parseFloat(row.querySelector('.chem-target').value) || 0;
+        var mn = parseFloat(row.querySelector('.chem-min').value) || 0;
+        var mx = parseFloat(row.querySelector('.chem-max').value) || 0;
+        vals[el] = t;
+        total += t;
+
+        var bandCell = row.querySelector('.chem-band');
+        var statusCell = row.querySelector('.chem-status');
+        var halfRange = ((mx - mn) / 2).toFixed(3);
+        bandCell.textContent = '±' + halfRange + '%';
+
+        if (mn <= t && t <= mx) {
+          statusCell.innerHTML = '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span>';
+        } else {
+          statusCell.innerHTML = '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Out of Bounds</span>';
+        }
+      });
+
+      var cev = (vals['C'] || 0) + (vals['Mn'] || 0) / 6 + ((vals['Cr'] || 0) + (vals['Mo'] || 0) + (vals['V'] || 0)) / 5 + ((vals['Ni'] || 0) + (vals['Cu'] || 0)) / 15;
+      document.getElementById('cev-value').textContent = cev.toFixed(3);
+      document.getElementById('total-alloy-value').textContent = total.toFixed(2) + '%';
+    }
+
+    function addElementRow() {
+      var tbody = document.getElementById('chemistry-tbody');
+      var tr = document.createElement('tr');
+      tr.setAttribute('data-el', 'Ti');
+      tr.innerHTML = '<td class="py-gutter-sm px-gutter-md font-label text-label-md text-light-on-surface">Ti (Titanium)</td>' +
+        '<td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.020" oninput="recalcChemistry()" class="chem-target w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>' +
+        '<td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.015" oninput="recalcChemistry()" class="chem-min w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>' +
+        '<td class="py-gutter-sm px-gutter-md"><input type="number" step="0.005" value="0.025" oninput="recalcChemistry()" class="chem-max w-28 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs text-mono-md"></td>' +
+        '<td class="py-gutter-sm px-gutter-md chem-band text-light-on-surface-variant">±0.005%</td>' +
+        '<td class="py-gutter-sm px-gutter-md chem-status"><span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Valid</span></td>';
+      tbody.appendChild(tr);
+      recalcChemistry();
+    }
+
+    function submitNewHeat() {
+      document.getElementById('submit-banner').hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+
+</body></html>

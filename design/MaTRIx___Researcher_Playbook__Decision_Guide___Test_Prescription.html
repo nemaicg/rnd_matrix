@@ -1,0 +1,690 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx — Researcher Playbook, Decision Guide &amp; Test Prescription</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Top Application Header -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../matrix-front-page/MaTRIxFrontPage.html" aria-label="Back to MaTRIx Front Page" class="inline-flex items-center justify-center p-gutter-sm rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant hover:bg-light-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="w-10 h-10 rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOWQK5vVMm5MJzaFW4UEMeNgNNiqBCX2DXjN8-YUXeayKASSMm5kY_C9mOfFH0YsyiEDBgkPd7P6ok5swciUQtqV8xqSBnke-SDqM6rr16MnIxqnN5AZSM7SH97h_k1Rm4tvQDFViKp0pNH_ekPGHDr1CnNcClgdknNKhzVbZGBC4fPsKFtKPeog6oWBMoXOjuAsfduV_zJIMGokLoSdlxIQ_AgMoqcngFy7rMNAFQdqEJqXaWwb1dBgU" alt="Tata Steel Logo" class="w-full h-full object-cover" data-stitch-original-src="54f2bfedab8d0172===../../uploads/logo-tata-steel-tata-steel-adbb4c.jpg">
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            MaTRIx Researcher Playbook &amp; Intelligent Test Prescription
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Effective Workflow Guide • Repeat-Test Gate • GPMS 2.0, Failure Analysis &amp; NPD Correlation Insights
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-ad-user" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Dr. A. Mukherjee (P-48219)</span>
+        </span>
+        <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-secondary transition-colors duration-state-change">
+          Open Front Page Hub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Quick Navigation Strip -->
+  <nav aria-label="MaTRIx Guide Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Front Page</span>
+        </a>
+        <a href="ResearcherWorkflowGuide.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+          <span data-design-text-token="label-md">Researcher Guide &amp; Prescription</span>
+        </a>
+        <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">New TRD Heat ID</span>
+        </a>
+        <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">EQBS Booking</span>
+        </a>
+        <a href="../test-results-explorer/TestResultsExplorer.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Results Explorer</span>
+        </a>
+        <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Correlation Study</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- 1. Interactive Study Objective Selector -->
+    <section aria-label="Select Research Objective" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">1. Choose Your Research Objective to Tailor Guidance &amp; Test Prescriptions</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Select a study type to see the recommended MaTRIx workflow, prior-data learnings, and prescribed additional tests</p>
+        </div>
+        <span id="scenario-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm" data-design-text-token="mono-sm">GPMS 2.0 • RD-2026-PA-0412</span>
+      </header>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-sm">
+        <button type="button" onclick="selectScenario(&#39;gpms&#39;, this)" class="scenario-btn rounded-md bg-light-secondary-container border-2 border-light-primary p-gutter-sm text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">GPMS 2.0 New Product Dev.</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-secondary-container">Target AHSS DP980/TRIP properties &amp; alloy-property correlation</span>
+        </button>
+        <button type="button" onclick="selectScenario(&#39;failure&#39;, this)" class="scenario-btn rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Failure Analysis (CCHP)</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Root-cause customer/plant failure linked to Plant MIS Heat ID</span>
+        </button>
+        <button type="button" onclick="selectScenario(&#39;benchmark&#39;, this)" class="scenario-btn rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Benchmark Sample Study</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Competitor steel reverse-engineering &amp; tentative chemistry</span>
+        </button>
+        <button type="button" onclick="selectScenario(&#39;trd&#39;, this)" class="scenario-btn rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary p-gutter-sm text-left flex flex-col gap-gutter-xs transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">New R&amp;D Heat (TRD)</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Create new lab melt Heat ID &amp; validate composition bounds</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. How to Use MaTRIx Effectively: 5-Step Researcher Playbook -->
+    <section aria-label="Effective MaTRIx Workflow Playbook" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2. How to Use MaTRIx Effectively (End-to-End Researcher Playbook)</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Follow these 5 steps to eliminate duplicate tests, maintain full Heat ID traceability, and accelerate R&amp;D outcomes</p>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-sm">
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs self-start rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">STEP 1</span>
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Link Production or R&amp;D Heat ID</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bind Plant MIS Heat (TSK/TSM/TSJ) for plant/CCHP samples, or create a new TRD Heat ID for lab melts &amp; benchmarks.</p>
+          </div>
+          <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="font-label text-label-sm text-light-primary underline">Create TRD Heat ID →</a>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs self-start rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm">STEP 2</span>
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Check Prior &amp; Similar-Grade Tests</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Review existing LIMS results for the same Heat ID or ≥80% similar alloy grades before requesting any new or repeat test.</p>
+          </div>
+          <a href="../test-results-explorer/TestResultsExplorer.html" class="font-label text-label-sm text-light-primary underline">Search Prior Results →</a>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs self-start rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">STEP 3</span>
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Request Testing &amp; Book EQBS</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Select only needed tests across R&amp;D labs (PDG/SCG/MCG/PAG/WJG), Plant QA, or External labs and reserve EQBS slots.</p>
+          </div>
+          <a href="../equipment-booking/EquipmentBookingAndParams.html" class="font-label text-label-sm text-light-primary underline">Book EQBS Slot →</a>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs self-start rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm">STEP 4</span>
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Evaluate vs. GPMS 2.0 / CCHP</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Track live completion in the Heat Ledger and compare LIMS outcomes against GPMS 2.0 milestones or CCHP criteria.</p>
+          </div>
+          <a href="../heat-test-ledger/HeatTestLedgerLive.html" class="font-label text-label-sm text-light-primary underline">View Heat Ledger →</a>
+        </article>
+
+        <article class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs self-start rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm">STEP 5</span>
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Correlate &amp; Accelerate NPD</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Study composition ↔ microstructure ↔ mechanical property trends to optimize alloy design and close failure investigations.</p>
+          </div>
+          <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="font-label text-label-sm text-light-primary underline">Open Correlation →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Decision Matrix: New Test vs. Already Done vs. Repeat Testing -->
+    <section aria-label="Test Necessity Decision Gate" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">3. Decision Gate: Is New Testing Required, Already Done, or Repeat Needed?</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use MaTRIx similarity matching and prior LIMS history before submitting a sample test request</p>
+        </div>
+        <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="font-label text-label-sm text-light-primary underline">Inspect Heat-Sample Lineage →</a>
+      </header>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+        <article class="rounded-md bg-success-container/40 border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-success-container">Already Done (&gt;95% Match)</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-mono text-mono-sm">REUSE DATA</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Same Heat ID or &gt;95% identical composition &amp; thermal cycle already tested in LIMS.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-success-container">Action: Link existing LIMS report to your GPMS 2.0 ID; skip new booking.</p>
+        </article>
+
+        <article class="rounded-md bg-warning-container/50 border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-warning-container">Repeat / Delta Needed (80–95%)</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm">REVIEW FIRST</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Similar grade exists, but process route, cooling rate, or property scatter requires verification.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-warning-container">Action: Study prior data, tick review gate, and book only missing/delta tests.</p>
+        </article>
+
+        <article class="rounded-md bg-info-container/40 border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-info-container">New Testing Required (&lt;80%)</span>
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">BOOK EQBS</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Novel chemistry, new TRD melt, customer failure (CCHP), or uncharacterized benchmark.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-info-container">Action: Run full prescribed characterization suite via Front Page Hub.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Split Intelligence: Learnings from Previous Results + Prescribed Additional Tests -->
+    <section aria-label="Learnings and Prescribed Tests" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- LEFT (5 cols): Learnings from Same Heat & Similar Grade Heats -->
+      <article class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">4. Learnings from Prior &amp; Similar Heats</h2>
+            <p id="learnings-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Insights from TSK-H26-8841 &amp; TRD-2025-IND-211 (DP980-CR)</p>
+          </div>
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">lightbulb</span>
+        </header>
+
+        <div id="learnings-list" class="flex flex-col gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Chemistry ↔ Microstructure Insight</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Increasing Si from 0.28% to 0.45% in TRD-2025-IND-211 suppressed carbide precipitation and raised UTS by +38 MPa without sacrificing elongation (14.8%).</p>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Prior Test Reuse Opportunity</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Spark OES chemistry and quasi-static tensile (PAG) are already validated on TSK-H26-8841; repeating baseline tensile is unnecessary unless heat-treatment changes.</p>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">GPMS 2.0 Gap Identified</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Hole Expansion Ratio (HER ≥ 35% target) and high-strain-rate crash response (500 s⁻¹) are missing for this alloy family.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- RIGHT (7 cols): Prescribed Additional Tests to Meet Objective -->
+      <article class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">5. Prescribed Additional Tests to Meet Study Objective</h2>
+            <p id="rx-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Recommended by MaTRIx for GPMS 2.0 Project RD-2026-PA-0412</p>
+          </div>
+          <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:bg-light-primary transition-colors duration-state-change">
+            Request Prescribed Tests →
+          </a>
+        </header>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+                <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Prescribed Test</th>
+                <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Lab / Facility</th>
+                <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Objective / Why Needed</th>
+                <th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Action</th>
+              </tr>
+            </thead>
+            <tbody id="rx-table-body" class="divide-y divide-light-outline-variant text-body-sm">
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface">Hole Expansion Ratio (ISO 16630)</td>
+                <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">PAG • Formability</td>
+                <td class="py-gutter-sm px-gutter-sm text-light-on-surface-variant">Verify ≥35% HER flangeability target for GPMS 2.0 AHSS gate</td>
+                <td class="py-gutter-sm px-gutter-sm"><a href="../equipment-booking/EquipmentBookingAndParams.html" class="font-label text-label-sm text-light-primary underline">Book EQBS →</a></td>
+              </tr>
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface">Gleeble 3800 CCT Dilatometry</td>
+                <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">PDG • Gleeble 3800</td>
+                <td class="py-gutter-sm px-gutter-sm text-light-on-surface-variant">Map 10–50°C/s cooling window to lock 30% martensite phase balance</td>
+                <td class="py-gutter-sm px-gutter-sm"><a href="../equipment-booking/EquipmentBookingAndParams.html" class="font-label text-label-sm text-light-primary underline">Book EQBS →</a></td>
+              </tr>
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface">EBSD Phase &amp; Grain Boundary Map</td>
+                <td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">MCG • FEG-SEM</td>
+                <td class="py-gutter-sm px-gutter-sm text-light-on-surface-variant">Quantify ferrite–martensite hardness contrast for NPD correlation</td>
+                <td class="py-gutter-sm px-gutter-sm"><a href="../equipment-booking/EquipmentBookingAndParams.html" class="font-label text-label-sm text-light-primary underline">Book EQBS →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. Informatic Flowchart: Sample Testing Procedure & Cross-GPMS 2.0 Heat Correlation -->
+    <section aria-label="Sample Testing and Heat Correlation Flowchart" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">6. Informatic Flowchart: Linking Samples to Unique Heat ID Across Researchers &amp; GPMS 2.0 Projects</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Every test performed by different researchers for different objectives converges back to one unique Heat ID for unified correlation</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Select GPMS 2.0 Heat Example">
+            <button type="button" onclick="selectFlowHeat(&#39;tsk&#39;, this)" class="flow-heat-btn px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container border border-light-primary font-mono text-mono-sm">TSK-H26-8841 (Plant MIS)</button>
+            <button type="button" onclick="selectFlowHeat(&#39;trd&#39;, this)" class="flow-heat-btn px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm hover:bg-light-surface-container">TRD-2026-IND-090 (R&amp;D Melt)</button>
+            <button type="button" onclick="selectFlowHeat(&#39;bnch&#39;, this)" class="flow-heat-btn px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm hover:bg-light-surface-container">TRD-2026-BNCH-014 (Benchmark)</button>
+          </div>
+          <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="font-label text-label-sm text-light-primary underline">Open Live Lineage Graph →</a>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-sm items-center">
+        <!-- Stage 1: Unique Heat ID -->
+        <div class="lg:col-span-2 rounded-md bg-light-primary-container text-light-on-primary-container p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-mono text-mono-sm">1. HEAT ANCHOR</span>
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#0369A1"></rect><circle cx="14" cy="14" r="5" fill="#E0F2FE"></circle></svg>
+          </div>
+          <h3 data-design-text-token="label-md" class="font-label text-label-md">Unique Heat ID</h3>
+          <p id="flow-heat-id" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary-container">TSK-H26-8841</p>
+          <p id="flow-heat-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">Plant MIS DP980-CR chemistry record synced with Ladle OES.</p>
+        </div>
+
+        <div class="flex justify-center text-light-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-lg">arrow_forward</span>
+        </div>
+
+        <!-- Stage 2: Different Researchers & GPMS 2.0 Projects -->
+        <div class="lg:col-span-3 rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-info-container text-on-info-container font-mono text-mono-sm">2. RESEARCHERS &amp; OBJECTIVES</span>
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#0369A1"></rect><circle cx="11" cy="11" r="2.5" fill="#E0F2FE"></circle><circle cx="18" cy="11" r="2.5" fill="#E0F2FE"></circle><path d="M8 19c0-2 1.5-3 3-3s3 1 3 3M15 19c0-2 1.5-3 3-3s3 1 3 3" stroke="#E0F2FE" stroke-width="1.6" stroke-linecap="round"></path></svg>
+          </div>
+          <div id="flow-researchers" class="flex flex-col gap-gutter-xs">
+            <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Dr. A. Mukherjee • <span class="font-mono">RD-2026-PA-0412</span></p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">NPD Formability &amp; Crash (PAG)</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Dr. S. Nair • <span class="font-mono">RD-2026-PD-0198</span></p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CCT &amp; Microstructure (PDG / MCG)</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Dr. R. Verma • <span class="font-mono">CCHP-2026-SS-0902</span></p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Failure &amp; Weldability (WJG / MCG)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-center text-light-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-lg">arrow_forward</span>
+        </div>
+
+        <!-- Stage 3: Sample Testing Procedure -->
+        <div class="lg:col-span-2 rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-warning-container text-on-warning-container font-mono text-mono-sm">3. TEST PROCEDURE</span>
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#B45309"></rect><path d="M9 14l3.5 3.5L19 11" stroke="#FEF3C7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">1. Prior-Test Gate</p>
+          <p id="flow-gate-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Reuse baseline OES &amp; tensile; book only HER &amp; HAZ tests.</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">2. EQBS + LIMS</p>
+          <p id="flow-lims-text" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bind samples TSK-H26-8841-S01..S09 to Heat ID.</p>
+        </div>
+
+        <div class="flex justify-center text-light-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-lg">arrow_forward</span>
+        </div>
+
+        <!-- Stage 4: Unified Heat Correlation -->
+        <div class="lg:col-span-2 rounded-md bg-success-container border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success text-on-success font-mono text-mono-sm">4. CORRELATION</span>
+            <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#15803D"></rect><path d="M8 20c3-8 6-11 12-11" stroke="#DCFCE7" stroke-width="2.2" stroke-linecap="round"></path><circle cx="20" cy="9" r="2" fill="#DCFCE7"></circle></svg>
+          </div>
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-on-success-container">Unified Heat Intelligence</h3>
+          <p id="flow-corr-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-container">All 3 GPMS 2.0 projects merge under TSK-H26-8841 for DP980 Composition ↔ Microstructure ↔ Property insights.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    var SCENARIOS = {
+      gpms: {
+        badge: 'GPMS 2.0 • RD-2026-PA-0412',
+        learningsSubtitle: 'Insights from TSK-H26-8841 & TRD-2025-IND-211 (DP980-CR)',
+        rxSubtitle: 'Recommended by MaTRIx for GPMS 2.0 Project RD-2026-PA-0412',
+        learnings: [
+          { title: 'Chemistry ↔ Microstructure Insight', body: 'Increasing Si from 0.28% to 0.45% in TRD-2025-IND-211 suppressed carbide precipitation and raised UTS by +38 MPa without sacrificing elongation (14.8%).' },
+          { title: 'Prior Test Reuse Opportunity', body: 'Spark OES chemistry and quasi-static tensile (PAG) are already validated on TSK-H26-8841; repeating baseline tensile is unnecessary unless heat-treatment changes.' },
+          { title: 'GPMS 2.0 Gap Identified', body: 'Hole Expansion Ratio (HER ≥ 35% target) and high-strain-rate crash response (500 s⁻¹) are missing for this alloy family.' }
+        ],
+        rx: [
+          { test: 'Hole Expansion Ratio (ISO 16630)', lab: 'PAG • Formability', why: 'Verify ≥35% HER flangeability target for GPMS 2.0 AHSS gate' },
+          { test: 'Gleeble 3800 CCT Dilatometry', lab: 'PDG • Gleeble 3800', why: 'Map 10–50°C/s cooling window to lock 30% martensite phase balance' },
+          { test: 'EBSD Phase & Grain Boundary Map', lab: 'MCG • FEG-SEM', why: 'Quantify ferrite–martensite hardness contrast for NPD correlation' }
+        ]
+      },
+      failure: {
+        badge: 'CCHP FAILURE • CCHP-2026-SS-0902',
+        learningsSubtitle: 'Insights from Plant MIS TSM-H26-3318 & Historical Edge-Crack Cases',
+        rxSubtitle: 'Recommended by MaTRIx for Failure Analysis CCHP-2026-SS-0902',
+        learnings: [
+          { title: 'Root-Cause Pattern in Similar Coils', body: 'Prior CCHP cases on TSM-H25-1904 linked edge cracking to MnS stringer inclusions at mid-thickness coupled with CEV > 0.58.' },
+          { title: 'Skip Duplicate Bulk Chemistry', body: 'Plant MIS heat TSM-H26-3318 already has verified ladle OES; focus lab time on localized fracture-zone characterization.' },
+          { title: 'Weldability / HAZ Risk', body: 'High local hardness (>410 HV) in the weld HAZ was observed in prior 2.1% Mn heats under rapid cooling.' }
+        ],
+        rx: [
+          { test: 'SEM Fractography + EDS Inclusion Map', lab: 'MCG • FEG-SEM', why: 'Identify MnS/Al₂O₃ crack initiation sites at failed edge' },
+          { test: 'Micro-Vickers Hardness Traverse', lab: 'MCG • Metallography', why: 'Check HAZ/band peak hardness (>400 HV threshold)' },
+          { test: 'Spot Weld LME / Cross-Tension Test', lab: 'WJG • Joining Lab', why: 'Validate weldability under customer stamping conditions' }
+        ]
+      },
+      benchmark: {
+        badge: 'BENCHMARK • TRD-2026-BNCH-014',
+        learningsSubtitle: 'Comparison vs. Competitor DP980-eq & Tata Steel TSK-H26-8841',
+        rxSubtitle: 'Recommended by MaTRIx for Benchmark Reverse-Engineering',
+        learnings: [
+          { title: 'Competitor Property Advantage', body: 'Benchmark TRD-2026-BNCH-014 achieved 1018 MPa UTS (+24 MPa over TSK-H26-8841) with slightly finer martensite islands (59% Ferrite / 35% Martensite).' },
+          { title: 'Tentative Chemistry Confirmation', body: 'Benchmark samples have no Plant MIS Heat ID; tentative chemistry must be locked via Spark OES + ICP-OES for microalloying (Nb/Ti/Mo).' },
+          { title: 'Coating & Corrosion Parity', body: 'Prior benchmark study showed Zn-Al-Mg coating weight uniformity drives 1.4x better EIS impedance.' }
+        ],
+        rx: [
+          { test: 'Spark OES + ICP-OES Trace Alloying', lab: 'PDG / Plant QA', why: 'Lock exact C, Mn, Si, Nb, Mo, B wt% from tentative benchmark spec' },
+          { test: 'EIS Corrosion & Coating Cross-Section', lab: 'SCG • EIS / Coating', why: 'Compare Zn coating phase & barrier impedance vs. Tata Steel standard' },
+          { test: 'HSR Tensile (100–500 s⁻¹)', lab: 'PAG • HSR 50 kN', why: 'Benchmark dynamic crash energy absorption against GPMS 2.0 target' }
+        ]
+      },
+      trd: {
+        badge: 'NEW TRD MELT • TRD-2026-IND-090',
+        learningsSubtitle: 'Design Guidance from TRD-2026-IND-089 & Bounds Validation',
+        rxSubtitle: 'Recommended by MaTRIx for New R&D Heat TRD-2026-IND-090',
+        learnings: [
+          { title: 'Alloy Window Optimization', body: 'Based on 12 past TRD melts, keeping CEV ≤ 0.56 with 0.03% Nb refines prior austenite grain size below 12 µm.' },
+          { title: 'Avoid Unnecessary Pilot Coating Early', body: 'Validate ingot chemistry and Gleeble thermal-mechanical response before scheduling SCG Pilot Coating Line.' },
+          { title: 'Mandatory New-Heat Baseline', body: 'Every newly cast TRD Heat ID requires Spark OES verification before downstream mechanical or corrosion testing.' }
+        ],
+        rx: [
+          { test: 'Spark OES Ingot Chemistry Check', lab: 'PDG • Melt Lab', why: 'Confirm actual cast wt% matches target TRD tolerance bounds' },
+          { test: 'Hot Rolling + Gleeble Simulation', lab: 'PDG • Gleeble 3800', why: 'Establish recrystallisation stop temperature (Tnr) and Ar3' },
+          { test: 'Sub-Size Tensile & Optical Microstructure', lab: 'PAG / MCG', why: 'Capture baseline YS/UTS/El% and phase fraction into MaTRIx DB' }
+        ]
+      }
+    };
+
+    function selectScenario(key, btn) {
+      var data = SCENARIOS[key];
+      document.querySelectorAll('.scenario-btn').forEach(function (el) {
+        var active = el === btn;
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('border-2', active);
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('bg-light-surface-container-low', !active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+        el.querySelectorAll('span').forEach(function (sp, idx) {
+          if (idx === 0) {
+            sp.classList.toggle('text-light-on-secondary-container', active);
+            sp.classList.toggle('text-light-on-surface', !active);
+          } else {
+            sp.classList.toggle('text-light-on-secondary-container', active);
+            sp.classList.toggle('text-light-on-surface-variant', !active);
+          }
+        });
+      });
+
+      document.getElementById('scenario-badge').textContent = data.badge;
+      document.getElementById('learnings-subtitle').textContent = data.learningsSubtitle;
+      document.getElementById('rx-subtitle').textContent = data.rxSubtitle;
+
+      document.getElementById('learnings-list').innerHTML = data.learnings.map(function (item) {
+        return '<div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">' +
+          '<p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">' + item.title + '</p>' +
+          '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + item.body + '</p>' +
+          '</div>';
+      }).join('');
+
+      document.getElementById('rx-table-body').innerHTML = data.rx.map(function (row) {
+        return '<tr>' +
+          '<td class="py-gutter-sm px-gutter-sm font-label text-label-sm text-light-on-surface">' + row.test + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm">' + row.lab + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm text-light-on-surface-variant">' + row.why + '</td>' +
+          '<td class="py-gutter-sm px-gutter-sm"><a href="../equipment-booking/EquipmentBookingAndParams.html" class="font-label text-label-sm text-light-primary underline">Book EQBS &rarr;</a></td>' +
+          '</tr>';
+      }).join('');
+    }
+
+    var FLOW_EXAMPLES = {
+      tsk: {
+        heatId: 'TSK-H26-8841',
+        heatDesc: 'Plant MIS DP980-CR chemistry record synced with Ladle OES.',
+        researchers: [
+          { name: 'Dr. A. Mukherjee', project: 'RD-2026-PA-0412', obj: 'NPD Formability & Crash (PAG)' },
+          { name: 'Dr. S. Nair', project: 'RD-2026-PD-0198', obj: 'CCT & Microstructure (PDG / MCG)' },
+          { name: 'Dr. R. Verma', project: 'CCHP-2026-SS-0902', obj: 'Failure & Weldability (WJG / MCG)' }
+        ],
+        gateText: 'Reuse baseline OES & tensile; book only HER & HAZ tests.',
+        limsText: 'Bind samples TSK-H26-8841-S01..S09 to Heat ID.',
+        corrText: 'All 3 GPMS 2.0 projects merge under TSK-H26-8841 for DP980 Composition ↔ Microstructure ↔ Property insights.'
+      },
+      trd: {
+        heatId: 'TRD-2026-IND-090',
+        heatDesc: 'New R&D 12% Mn Wear Plate melt with tentative target bounds.',
+        researchers: [
+          { name: 'Dr. K. Deshmukh', project: 'RD-2026-WR-0305', obj: 'Abrasion & Impact Wear (PDG / PAG)' },
+          { name: 'Dr. S. Nair', project: 'RD-2026-MC-0114', obj: 'Austenite Stability & EBSD (MCG)' },
+          { name: 'Dr. P. Chatterjee', project: 'RD-2026-WJ-0087', obj: 'Hardfacing & Weld HAZ (WJG)' }
+        ],
+        gateText: 'New TRD melt (<80% match): run mandatory Spark OES first.',
+        limsText: 'Bind ingot & rolled samples TRD-2026-IND-090-S01..S06.',
+        corrText: 'Wear, EBSD, and HAZ results converge under TRD-2026-IND-090 to validate Mn/C work-hardening response.'
+      },
+      bnch: {
+        heatId: 'TRD-2026-BNCH-014',
+        heatDesc: 'Competitor Zn-Al-Mg coated AHSS benchmark sample.',
+        researchers: [
+          { name: 'Dr. M. Sen', project: 'RD-2026-SC-0219', obj: 'EIS & Salt-Spray Corrosion (SCG)' },
+          { name: 'Dr. A. Mukherjee', project: 'RD-2026-PA-0412', obj: 'HSR Crash & Formability (PAG)' },
+          { name: 'Dr. T. Roy', project: 'RD-2026-PD-0205', obj: 'ICP-OES & Coating Cross-Section (PDG)' }
+        ],
+        gateText: 'No Plant MIS Heat ID: lock tentative chemistry via ICP-OES.',
+        limsText: 'Bind benchmark coupons TRD-2026-BNCH-014-S01..S05.',
+        corrText: 'Corrosion, HSR crash, and coating thickness data merge under TRD-2026-BNCH-014 for parity benchmarking.'
+      }
+    };
+
+    function selectFlowHeat(key, btn) {
+      var ex = FLOW_EXAMPLES[key];
+      document.querySelectorAll('.flow-heat-btn').forEach(function (el) {
+        var active = el === btn;
+        el.classList.toggle('bg-light-secondary-container', active);
+        el.classList.toggle('text-light-on-secondary-container', active);
+        el.classList.toggle('border-light-primary', active);
+        el.classList.toggle('bg-light-surface-container-low', !active);
+        el.classList.toggle('text-light-on-surface-variant', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+      });
+
+      document.getElementById('flow-heat-id').textContent = ex.heatId;
+      document.getElementById('flow-heat-desc').textContent = ex.heatDesc;
+      document.getElementById('flow-gate-text').textContent = ex.gateText;
+      document.getElementById('flow-lims-text').textContent = ex.limsText;
+      document.getElementById('flow-corr-text').textContent = ex.corrText;
+
+      document.getElementById('flow-researchers').innerHTML = ex.researchers.map(function (r) {
+        return '<div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs">' +
+          '<p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">' + r.name + ' &bull; <span class="font-mono">' + r.project + '</span></p>' +
+          '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + r.obj + '</p>' +
+          '</div>';
+      }).join('');
+    }
+  </script>
+
+
+</body></html>

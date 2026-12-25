@@ -1,0 +1,552 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx — Easy Test Results Explorer (Heat, Alloy, Grade, GPMS, Properties)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Shared App Header -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center justify-center p-gutter-sm rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">manage_search</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            Tata Steel R&amp;D MaTRIx — Easy Test Results Explorer
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Browse Earlier Test Results by Heat ID, Similar Alloy Composition, Steel Grade, GPMS 2.0 Project ID, or Microstructure &amp; Mechanical Properties
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-results-count" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">database</span>
+          <span id="visible-count-badge" data-design-text-token="label-sm" class="font-label text-label-sm">8 Historical Records</span>
+        </span>
+        <span data-component-id="badge-lims-sync" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">sync</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">MaTRIx Intelligence Index</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Unified MaTRIx Module Nav -->
+  <nav aria-label="MaTRIx Workflow Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-gutter-sm">
+      <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">1. Request &amp; Flowchart</span>
+      </a>
+      <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">2. New TRD Heat ID</span>
+      </a>
+      <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">3. Equipment &amp; EQBS</span>
+      </a>
+      <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">4. LIMS Result Entry</span>
+      </a>
+      <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">5. Heat-Sample Lineage</span>
+      </a>
+      <a href="../researcher-dashboard/ResearcherTestingDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">6. Researcher Dashboard</span>
+      </a>
+      <a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">7. Heat Correlation</span>
+      </a>
+      <a href="../lab-efficiency-dashboard/LabEfficiencyUtilizationDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">8. Lab Efficiency</span>
+      </a>
+      <a href="../heat-test-ledger/HeatTestLedgerLive.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">9. Date-Wise &amp; Heat Ledger</span>
+      </a>
+      <a href="TestResultsExplorer.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+        <span data-design-text-token="label-md">10. Test Results Explorer</span>
+      </a>
+      <a href="../researcher-guide/ResearcherWorkflowGuide.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">Researcher Guide</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Pictorial Infographic: 5-Lens MaTRIx Knowledge Discovery -->
+    <section aria-label="5-Lens Discovery Infographic" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface">5-Lens Intelligence Index: Locate Any Prior Result Before Booking New Tests</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">14,820 Indexed Records</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-5 gap-gutter-sm">
+        <div class="rounded-md bg-light-secondary-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0F2D52"></rect><path d="M9 12h14M9 16h10M9 20h14" stroke="#D7E0F4" stroke-width="2" stroke-linecap="round"></path></svg>
+          <span class="font-label text-label-sm text-light-on-secondary-container">Heat ID</span>
+        </div>
+        <div class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#B45309"></rect><circle cx="12" cy="12" r="2.5" fill="#FEF3C7"></circle><circle cx="20" cy="12" r="2.5" fill="#FEF3C7"></circle><circle cx="16" cy="20" r="2.5" fill="#FEF3C7"></circle></svg>
+          <span class="font-label text-label-sm text-on-warning-container">Similar Alloy</span>
+        </div>
+        <div class="rounded-md bg-info-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0369A1"></rect><rect x="9" y="10" width="14" height="12" rx="2" stroke="#E0F2FE" stroke-width="2"></rect></svg>
+          <span class="font-label text-label-sm text-on-info-container">Steel Grade</span>
+        </div>
+        <div class="rounded-md bg-success-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#15803D"></rect><path d="M10 16l4 4 8-8" stroke="#DCFCE7" stroke-width="2.2" stroke-linecap="round"></path></svg>
+          <span class="font-label text-label-sm text-on-success-container">GPMS 2.0 ID</span>
+        </div>
+        <div class="rounded-md bg-light-error-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#BA1A1A"></rect><path d="M9 22l4-8 4 5 3-4 3 7H9z" fill="#FFDAD6"></path></svg>
+          <span class="font-label text-label-sm text-light-on-error-container">Properties</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Lens View Switcher & Instant Search -->
+    <section aria-label="Group and Filter Test Results" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Group Earlier Test Results By</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Switch between five instant views to locate prior R&amp;D, plant, or benchmark test data</p>
+        </div>
+        <div class="relative flex items-center w-full sm:w-80">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-sm text-light-on-surface-variant text-body-lg">search</span>
+          <input id="explorer-search" type="search" oninput="renderGroups()" placeholder="Search Heat ID, Grade, Alloy, GPMS, UTS..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest pl-gutter-xl pr-gutter-md py-gutter-xs text-body-md font-body text-light-on-surface">
+        </div>
+      </div>
+
+      <!-- 5 Grouping Tabs -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-sm" role="tablist" aria-label="Grouping Dimensions">
+        <button type="button" role="tab" aria-selected="true" onclick="setLens(&#39;heat&#39;, this)" class="lens-tab rounded-md border-2 border-light-primary bg-light-secondary-container px-gutter-md py-gutter-sm text-left transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-secondary-container">1. Heat ID</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-secondary-container">TSK, TSM, TSJ, TRD</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="setLens(&#39;alloy&#39;, this)" class="lens-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-left hover:border-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">2. Similar Alloy</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Composition families</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="setLens(&#39;grade&#39;, this)" class="lens-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-left hover:border-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">3. Steel Grade</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">DP980, TRIP, IF-HS</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="setLens(&#39;gpms&#39;, this)" class="lens-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-left hover:border-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">4. GPMS 2.0 Project</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Project &amp; CCHP IDs</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" onclick="setLens(&#39;props&#39;, this)" class="lens-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm text-left hover:border-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="block font-label text-label-md text-light-on-surface">5. Microstructure &amp; Mech.</span>
+          <span data-design-text-token="body-sm" class="block font-body text-body-sm text-light-on-surface-variant">Phase &amp; UTS/YS bands</span>
+        </button>
+      </div>
+
+      <!-- Quick Filter Chips for Active Lens -->
+      <div id="lens-chips" class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant"></div>
+    </section>
+
+    <!-- Grouped Test Results Container -->
+    <section id="groups-container" aria-label="Grouped Historical Test Results" class="flex flex-col gap-gutter-md"></section>
+
+  </main>
+
+  <script>
+    var records = [
+      {
+        sampleId: 'SMP-2026-TSK-0419A',
+        heatId: 'TSK-H26-8841',
+        alloyFamily: '0.14C–2.10Mn–0.45Si–0.03Nb',
+        chemistry: '0.142C · 2.11Mn · 0.44Si · 0.031Nb',
+        grade: 'DP980-CR',
+        gpmsId: 'RD-2026-PA-0412',
+        propBand: 'Ferrite + Martensite (UTS 950–1050 MPa)',
+        microstructure: '62% Ferrite + 31% Martensite + 7% Bainite',
+        mechanical: 'YS 642 · UTS 994 MPa · El 14.8%',
+        equipment: 'Gleeble 3800 · Spark OES',
+        date: '20 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2026-TSK-0419C',
+        heatId: 'TSK-H26-8841',
+        alloyFamily: '0.14C–2.10Mn–0.45Si–0.03Nb',
+        chemistry: '0.142C · 2.11Mn · 0.44Si · 0.031Nb',
+        grade: 'DP980-CR',
+        gpmsId: 'RD-2026-PA-0412',
+        propBand: 'Ferrite + Martensite (UTS 950–1050 MPa)',
+        microstructure: '58% Ferrite + 34% Martensite + 8% Bainite',
+        mechanical: 'Ac1 728°C · UTS 1012 MPa · HV 305',
+        equipment: 'PDG Gleeble 3800 (25°C/s)',
+        date: '23 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2025-TRD-0411',
+        heatId: 'TRD-2025-IND-211',
+        alloyFamily: '0.14C–2.10Mn–0.45Si–0.03Nb',
+        chemistry: '0.141C · 2.08Mn · 0.44Si · 0.031Nb',
+        grade: 'DP980-CR',
+        gpmsId: 'RD-2026-PA-0412',
+        propBand: 'Ferrite + Martensite (UTS 950–1050 MPa)',
+        microstructure: '60% Ferrite + 32% Martensite + 8% Bainite',
+        mechanical: 'YS 648 · UTS 1005 MPa · El 14.5%',
+        equipment: 'PDG Gleeble 3800 · Tensile',
+        date: '14 Nov 2025'
+      },
+      {
+        sampleId: 'SMP-2026-TRD-0112',
+        heatId: 'TRD-2026-IND-090',
+        alloyFamily: '0.14C–2.10Mn–0.45Si–0.03Nb',
+        chemistry: '0.138C · 2.09Mn · 0.46Si · 0.029Nb',
+        grade: 'DP980-CR',
+        gpmsId: 'POC Idea-2026-114',
+        propBand: 'Ferrite + Martensite (UTS 950–1050 MPa)',
+        microstructure: '61% Ferrite + 33% Martensite + 6% Bainite',
+        mechanical: 'CEV 0.562 · YS 635 · UTS 988 MPa',
+        equipment: 'PDG Induction Melt · MCG OES',
+        date: '17 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2026-BNCH-014',
+        heatId: 'TRD-2026-BNCH-014',
+        alloyFamily: '0.14C–2.10Mn–0.45Si–0.03Nb',
+        chemistry: '0.145C · 2.14Mn · 0.42Si · 0.028Nb (Verified)',
+        grade: 'Competitor DP980-eq',
+        gpmsId: 'Benchmark / Competitor',
+        propBand: 'Ferrite + Martensite (UTS 950–1050 MPa)',
+        microstructure: '59% Ferrite + 35% Martensite + 6% Bainite',
+        mechanical: 'YS 655 · UTS 1018 MPa · El 14.1%',
+        equipment: 'MCG Spark OES · SEM-EDS',
+        date: '22 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2026-TRD-0074',
+        heatId: 'TRD-2026-IND-074',
+        alloyFamily: '0.18C–1.50Mn–0.80Al–0.40Si',
+        chemistry: '0.182C · 1.51Mn · 0.79Al · 0.41Si',
+        grade: 'TRIP780-Al',
+        gpmsId: 'RD-2026-PD-0198',
+        propBand: 'Ferrite + Bainite + RA (UTS 750–850 MPa)',
+        microstructure: '55% Ferrite + 30% Bainite + 15% Retained Austenite',
+        mechanical: 'YS 490 · UTS 805 MPa · El 24.5%',
+        equipment: 'PDG CAL/CGL Simulator · XRD',
+        date: '10 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2026-TSJ-0288',
+        heatId: 'TSJ-H26-5104',
+        alloyFamily: '0.002C–0.12Mn–0.04Ti (IF-HS)',
+        chemistry: '0.0022C · 0.12Mn · 0.041Ti · 0.008P',
+        grade: 'IF-HS Auto Sheet',
+        gpmsId: 'RD-2026-SC-0087',
+        propBand: 'Single-Phase Ferrite (UTS 300–350 MPa)',
+        microstructure: '100% Equiaxed Ferrite (GS 12.4 µm)',
+        mechanical: 'YS 168 · UTS 312 MPa · El 38.2%',
+        equipment: 'TSJ QA Tensile · r-bar Value',
+        date: '16 Dec 2026'
+      },
+      {
+        sampleId: 'SMP-2026-TSM-0095',
+        heatId: 'TSM-H26-3318',
+        alloyFamily: '0.22C–1.45Mn–0.30Cr–0.002B',
+        chemistry: '0.221C · 1.46Mn · 0.31Cr · 0.0022B',
+        grade: 'Wear Plate (CMP-902)',
+        gpmsId: 'CCHP-2026-SS-0902',
+        propBand: 'Tempered Martensite (UTS 1000–1100 MPa)',
+        microstructure: '92% Tempered Martensite + 8% Bainite',
+        mechanical: 'YS 895 · UTS 1030 MPa · HV 340',
+        equipment: 'PAG HSR 50 kN · IIT Madras',
+        date: '14 Dec 2026'
+      }
+    ];
+
+    var currentLens = 'heat';
+    var activeChip = 'ALL';
+
+    var lensConfig = {
+      heat: { field: 'heatId', label: 'Heat ID' },
+      alloy: { field: 'alloyFamily', label: 'Similar Alloy Composition' },
+      grade: { field: 'grade', label: 'Steel Grade' },
+      gpms: { field: 'gpmsId', label: 'GPMS 2.0 Project / CCHP ID' },
+      props: { field: 'propBand', label: 'Microstructure & Mechanical Band' }
+    };
+
+    function setLens(lens, btn) {
+      currentLens = lens;
+      activeChip = 'ALL';
+      document.querySelectorAll('.lens-tab').forEach(function (el) {
+        var isTarget = el === btn;
+        el.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+        el.classList.toggle('border-2', isTarget);
+        el.classList.toggle('border-light-primary', isTarget);
+        el.classList.toggle('bg-light-secondary-container', isTarget);
+        el.classList.toggle('border', !isTarget);
+        el.classList.toggle('border-light-outline-variant', !isTarget);
+        el.classList.toggle('bg-light-surface-container-low', !isTarget);
+      });
+      renderChips();
+      renderGroups();
+    }
+
+    function setChip(val) {
+      activeChip = val;
+      renderChips();
+      renderGroups();
+    }
+
+    function renderChips() {
+      var field = lensConfig[currentLens].field;
+      var uniqueVals = [];
+      records.forEach(function (r) {
+        if (uniqueVals.indexOf(r[field]) === -1) uniqueVals.push(r[field]);
+      });
+      var html = '<button type="button" onclick="setChip(\'ALL\')" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm ' +
+        (activeChip === 'ALL' ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-low border border-light-outline-variant text-light-on-surface') +
+        '">All (' + records.length + ')</button>';
+      uniqueVals.forEach(function (v) {
+        var count = records.filter(function (r) { return r[field] === v; }).length;
+        var active = activeChip === v;
+        html += '<button type="button" onclick="setChip(\'' + v.replace(/'/g, "\\'") + '\')" class="px-gutter-md py-gutter-xs rounded-full font-label text-label-sm ' +
+          (active ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-low border border-light-outline-variant text-light-on-surface') +
+          '">' + v + ' (' + count + ')</button>';
+      });
+      document.getElementById('lens-chips').innerHTML = html;
+    }
+
+    function renderGroups() {
+      var field = lensConfig[currentLens].field;
+      var query = (document.getElementById('explorer-search').value || '').trim().toLowerCase();
+      var filtered = records.filter(function (r) {
+        if (activeChip !== 'ALL' && r[field] !== activeChip) return false;
+        if (!query) return true;
+        return (
+          r.heatId.toLowerCase().indexOf(query) !== -1 ||
+          r.sampleId.toLowerCase().indexOf(query) !== -1 ||
+          r.grade.toLowerCase().indexOf(query) !== -1 ||
+          r.alloyFamily.toLowerCase().indexOf(query) !== -1 ||
+          r.chemistry.toLowerCase().indexOf(query) !== -1 ||
+          r.gpmsId.toLowerCase().indexOf(query) !== -1 ||
+          r.microstructure.toLowerCase().indexOf(query) !== -1 ||
+          r.mechanical.toLowerCase().indexOf(query) !== -1
+        );
+      });
+
+      document.getElementById('visible-count-badge').textContent = filtered.length + ' Historical Record' + (filtered.length === 1 ? '' : 's');
+
+      var groups = {};
+      var order = [];
+      filtered.forEach(function (r) {
+        var key = r[field];
+        if (!groups[key]) {
+          groups[key] = [];
+          order.push(key);
+        }
+        groups[key].push(r);
+      });
+
+      var container = document.getElementById('groups-container');
+      if (order.length === 0) {
+        container.innerHTML = '<div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg text-center"><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">No historical test records match your current filter.</p></div>';
+        return;
+      }
+
+      var html = '';
+      order.forEach(function (groupKey) {
+        var rows = groups[groupKey];
+        html += '<article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">';
+        html += '<header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">';
+        html += '<div class="flex items-center gap-gutter-sm">';
+        html += '<span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">' + lensConfig[currentLens].label + '</span>';
+        html += '<h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">' + groupKey + '</h3>';
+        html += '</div>';
+        html += '<span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm tabular-nums">' + rows.length + ' Test' + (rows.length === 1 ? '' : 's') + '</span>';
+        html += '</header>';
+
+        html += '<div class="overflow-x-auto"><table class="w-full text-left border-collapse"><thead><tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Sample &amp; Heat ID</th>';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Grade &amp; Chemistry</th>';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">GPMS / CCHP ID</th>';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Microstructure</th>';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Mechanical Properties</th>';
+        html += '<th class="py-gutter-xs px-gutter-sm font-label text-label-sm">Tested On</th>';
+        html += '</tr></thead><tbody class="divide-y divide-light-outline-variant text-body-sm">';
+
+        rows.forEach(function (r) {
+          html += '<tr>';
+          html += '<td class="py-gutter-sm px-gutter-sm"><span class="block font-mono text-mono-sm text-light-primary">' + r.sampleId + '</span><span class="block font-mono text-mono-sm text-light-on-surface-variant">' + r.heatId + '</span></td>';
+          html += '<td class="py-gutter-sm px-gutter-sm"><span class="block font-label text-label-sm text-light-on-surface">' + r.grade + '</span><span class="block font-mono text-mono-sm text-light-on-surface-variant tabular-nums">' + r.chemistry + '</span></td>';
+          html += '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-light-on-surface">' + r.gpmsId + '</td>';
+          html += '<td class="py-gutter-sm px-gutter-sm text-light-on-surface">' + r.microstructure + '</td>';
+          html += '<td class="py-gutter-sm px-gutter-sm font-mono text-mono-sm text-on-success-container tabular-nums">' + r.mechanical + '</td>';
+          html += '<td class="py-gutter-sm px-gutter-sm"><span class="block font-mono text-mono-sm text-light-on-surface tabular-nums">' + r.date + '</span><a href="../heat-correlation-dashboard/HeatCorrelationDashboard.html" class="font-label text-label-sm text-light-primary underline">Correlate &rarr;</a></td>';
+          html += '</tr>';
+        });
+
+        html += '</tbody></table></div></article>';
+      });
+      container.innerHTML = html;
+    }
+
+    renderChips();
+    renderGroups();
+  </script>
+
+
+</body></html>

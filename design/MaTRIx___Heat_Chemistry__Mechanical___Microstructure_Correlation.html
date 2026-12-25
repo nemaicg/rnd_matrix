@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaTRIx — Heat Chemistry, Mechanical &amp; Microstructure Correlation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea35c926ad4d0bb0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#0C4A6E',
+        'light-primary': '#001835',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2D52',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#555F70',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E0F4',
+        'light-on-secondary-container': '#121C2A',
+        'light-tertiary': '#291300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#472400',
+        'light-on-tertiary-container': '#FFDCC1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#143156',
+        'dark-primary-container': '#0F2D52',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#BDC7DB',
+        'dark-on-secondary': '#283140',
+        'dark-secondary-container': '#40495A',
+        'dark-on-secondary-container': '#D9E3F7',
+        'dark-tertiary': '#F6BA88',
+        'dark-on-tertiary': '#4B2702',
+        'dark-tertiary-container': '#472400',
+        'dark-on-tertiary-container': '#FFDCC1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body">
+
+  <!-- Shared App Header -->
+  <header class="bg-light-primary-container text-light-on-primary-container px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center justify-center p-gutter-sm rounded-md bg-light-primary text-light-on-primary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hub</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container text-balance">
+            Tata Steel R&amp;D MaTRIx — Heat Chemistry, Mechanical &amp; Microstructure Correlation
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary-container">
+            Multi-Test Aggregation per Heat ID • Structure–Property Correlation &amp; Similar Alloy Grade Benchmarks
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-ad-live" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">AD SSO: Dr. Anirban Mukherjee (P-48219)</span>
+        </span>
+        <span data-component-id="badge-db-live" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">analytics</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">MaTRIx Intelligence Engine</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Unified MaTRIx Module Nav -->
+  <nav aria-label="MaTRIx Workflow Navigation" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-sm">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center gap-gutter-sm">
+      <a href="../matrix-front-page/MaTRIxFrontPage.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">1. Request &amp; Flowchart</span>
+      </a>
+      <a href="../new-trd-heat-id/NewTrdHeatIdForm.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">2. New TRD Heat ID</span>
+      </a>
+      <a href="../equipment-booking/EquipmentBookingAndParams.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">3. Equipment &amp; EQBS</span>
+      </a>
+      <a href="../lims-results-entry/LimsResultEntryAndTraceability.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">4. LIMS Result Entry</span>
+      </a>
+      <a href="../heat-sample-lineage/HeatSampleLineageExplorer.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">5. Heat-Sample Lineage</span>
+      </a>
+      <a href="../researcher-dashboard/ResearcherTestingDashboard.html" class="px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+        <span data-design-text-token="label-md">6. Researcher Dashboard</span>
+      </a>
+      <a href="HeatCorrelationDashboard.html" aria-current="page" class="px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+        <span data-design-text-token="label-md">7. Heat Correlation</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto p-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Pictorial Infographic: Composition -> Microstructure -> Property Correlation -->
+    <section aria-label="Structure-Property Correlation Infographic" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface">MaTRIx Metallurgical Chain: Composition ↔ Microstructure ↔ Mechanical Properties</span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">ICME Structure-Property Link</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm">
+        <div class="rounded-md bg-warning-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#B45309"></rect>
+            <circle cx="14" cy="15" r="3.5" fill="#FEF3C7"></circle>
+            <circle cx="26" cy="15" r="3.5" fill="#FEF3C7"></circle>
+            <circle cx="20" cy="26" r="3.5" fill="#FEF3C7"></circle>
+            <path d="M16.5 17l2.5 6M23.5 17l-2.5 6M17.5 15h5" stroke="#FEF3C7" stroke-width="1.8"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-warning-container">1. Alloy Chemistry (OES)</p>
+            <p class="font-body text-body-sm text-on-warning-container">C, Mn, Si, Nb, Cr → CEV 0.562</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-info-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#0369A1"></rect>
+            <polygon points="14,11 24,11 28,20 22,28 13,26 10,18" fill="none" stroke="#E0F2FE" stroke-width="2.2"></polygon>
+            <path d="M14 11l6 9 8 0M20 20l2 8" stroke="#E0F2FE" stroke-width="1.8"></path>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-info-container">2. Microstructure (EBSD)</p>
+            <p class="font-body text-body-sm text-on-info-container">58% Ferrite / 32% Martensite / 10% B</p>
+          </div>
+        </div>
+        <div class="rounded-md bg-success-container border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#15803D"></rect>
+            <path d="M10 28c4-12 8-16 20-16" stroke="#DCFCE7" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="30" cy="12" r="2.5" fill="#DCFCE7"></circle>
+          </svg>
+          <div>
+            <p class="font-label text-label-sm text-on-success-container">3. Mechanical Output</p>
+            <p class="font-body text-body-sm text-on-success-container">UTS 994 MPa • El 15.2% • HER 38%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heat Selector & Metadata Strip -->
+    <section aria-label="Select Heat ID for Correlation" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Select Source Heat ID</span>
+          <select id="heat-selector" onchange="switchHeat(this.value)" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-xs font-mono text-mono-md text-light-primary focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="TSK-H26-8841">TSK-H26-8841 (TSK • AHSS DP980 Coil)</option>
+            <option value="TRD-2026-IND-089">TRD-2026-IND-089 (TRD • Nb-Ti Lab Melt)</option>
+            <option value="TSJ-H26-5104">TSJ-H26-5104 (TSJ • IF-HS Auto Sheet)</option>
+          </select>
+        </label>
+        <div class="h-10 w-px bg-light-outline-variant hidden sm:block"></div>
+        <div>
+          <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Linked Samples &amp; Labs</span>
+          <span id="heat-samples-meta" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">4 Samples • PDG, MCG, PAG, TSK QA</span>
+        </div>
+        <div>
+          <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">GPMS 2.0 Project</span>
+          <span id="heat-project-meta" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">RD-2026-PA-0412</span>
+        </div>
+      </div>
+
+      <span id="heat-cev-badge" class="px-gutter-md py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm" data-design-text-token="mono-sm">CEV (IIW): 0.562 • Chemistry Verified</span>
+    </section>
+
+    <!-- Row 1: Resulted Steel Chemistry (5 cols) + Multi-Test Results from Same Heat (7 cols) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Resulted Steel Chemistry -->
+      <section aria-label="Resulted Steel Chemistry" class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">1. Resulted Steel Chemistry (wt%)</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MCG Spark OES actual melt verification</p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Within Spec</span>
+        </header>
+
+        <div id="chemistry-grid" class="grid grid-cols-3 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">C (Carbon)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">0.142%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Mn (Manganese)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">2.110%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Si (Silicon)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-primary">0.460%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Cr (Chromium)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.350%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Al (Aluminum)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.038%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Nb (Niobium)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.032%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">Ti (Titanium)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.018%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">P (Phosphorus)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.011%</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <span data-design-text-token="label-sm" class="block font-label text-label-sm text-light-on-surface-variant">S (Sulfur)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface">0.004%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Different Test Results from Same Heat -->
+      <section aria-label="Different Test Results from Same Heat" class="lg:col-span-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <header class="pb-gutter-sm border-b border-light-outline-variant">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2. Different Test Results from Same Heat</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All LIMS &amp; EQBS mechanical and physical tests linked to the selected Heat ID</p>
+        </header>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Sample ID</span></th>
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">Test / Equipment</span></th>
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">YS (MPa)</span></th>
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">UTS (MPa)</span></th>
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">El (%)</span></th>
+                <th class="py-gutter-sm px-gutter-sm font-label text-label-sm"><span data-design-text-token="label-sm">HV10</span></th>
+              </tr>
+            </thead>
+            <tbody id="same-heat-tbody" class="divide-y divide-light-outline-variant font-mono text-mono-sm tabular-nums">
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm text-light-primary">SMP-2026-TSK-0419A</td>
+                <td class="py-gutter-sm px-gutter-sm font-body text-body-sm text-light-on-surface">TSK QA Tensile (Coil Head)</td>
+                <td class="py-gutter-sm px-gutter-sm">642</td>
+                <td class="py-gutter-sm px-gutter-sm">994</td>
+                <td class="py-gutter-sm px-gutter-sm">14.8%</td>
+                <td class="py-gutter-sm px-gutter-sm">312</td>
+              </tr>
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm text-light-primary">SMP-2026-TSK-0419B</td>
+                <td class="py-gutter-sm px-gutter-sm font-body text-body-sm text-light-on-surface">PAG HSR 50 kN (100/s Crash)</td>
+                <td class="py-gutter-sm px-gutter-sm">718</td>
+                <td class="py-gutter-sm px-gutter-sm">1062</td>
+                <td class="py-gutter-sm px-gutter-sm">13.2%</td>
+                <td class="py-gutter-sm px-gutter-sm">324</td>
+              </tr>
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm text-light-primary">SMP-2026-TSK-0419C</td>
+                <td class="py-gutter-sm px-gutter-sm font-body text-body-sm text-light-on-surface">PDG Gleeble 3800 (25°C/s CCT)</td>
+                <td class="py-gutter-sm px-gutter-sm">655</td>
+                <td class="py-gutter-sm px-gutter-sm">1012</td>
+                <td class="py-gutter-sm px-gutter-sm">14.1%</td>
+                <td class="py-gutter-sm px-gutter-sm">318</td>
+              </tr>
+              <tr>
+                <td class="py-gutter-sm px-gutter-sm text-light-primary">SMP-2026-TSK-0419D</td>
+                <td class="py-gutter-sm px-gutter-sm font-body text-body-sm text-light-on-surface">WJG Fronius TIG (HAZ Zone)</td>
+                <td class="py-gutter-sm px-gutter-sm">610</td>
+                <td class="py-gutter-sm px-gutter-sm">948</td>
+                <td class="py-gutter-sm px-gutter-sm">11.6%</td>
+                <td class="py-gutter-sm px-gutter-sm">295</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- Row 2: Chemistry <-> Mechanical <-> Microstructure Correlation -->
+    <section aria-label="Microstructure and Property Correlation" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="pb-gutter-sm border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">3. Chemistry ↔ Mechanical Properties ↔ Microstructure Correlation</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MCG SEM/EBSD phase quantification correlated with tensile strength-ductility balance</p>
+        </div>
+        <span id="micro-summary-badge" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">Grain Size: 8.4 μm • Ferrite-Martensite Dual Phase</span>
+      </header>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <!-- Phase Fraction Breakdown (5 cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-label-sm font-label">
+              <span data-design-text-token="label-sm">Polygonal Ferrite (Ductile Matrix)</span>
+              <span id="phase-ferrite-val" data-design-text-token="mono-sm" class="font-mono">62%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="phase-ferrite-bar" class="h-full bg-info" style="width: 62%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-label-sm font-label">
+              <span data-design-text-token="label-sm">Martensite Islands (Strength Driver)</span>
+              <span id="phase-martensite-val" data-design-text-token="mono-sm" class="font-mono">28%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="phase-martensite-bar" class="h-full bg-light-primary" style="width: 28%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-label-sm font-label">
+              <span data-design-text-token="label-sm">Bainite + Retained Austenite</span>
+              <span id="phase-bainite-val" data-design-text-token="mono-sm" class="font-mono">10%</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden">
+              <div id="phase-bainite-bar" class="h-full bg-warning" style="width: 10%"></div>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm">
+            <p id="correlation-insight" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+              <strong>Correlation:</strong> 2.11% Mn + 0.35% Cr hardenability yields 28% martensite (UTS 994–1062 MPa), while 0.032% Nb refines ferrite grains to 8.4 μm, sustaining 14.8% elongation.
+            </p>
+          </div>
+        </div>
+
+        <!-- Inline SVG Correlation Plot: UTS vs Total Elongation (7 cols) -->
+        <div class="lg:col-span-7 rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Strength–Ductility Envelope (UTS MPa vs. Elongation %)</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Heat Samples vs. Similar Grades</span>
+          </div>
+          <svg viewBox="0 0 600 190" class="w-full h-44" role="img" aria-label="UTS versus Elongation correlation scatter plot">
+            <!-- Axes -->
+            <line x1="50" y1="20" x2="50" y2="155" stroke="#74777F" stroke-width="1.5"></line>
+            <line x1="50" y1="155" x2="575" y2="155" stroke="#74777F" stroke-width="1.5"></line>
+            <!-- Gridlines -->
+            <line x1="50" y1="65" x2="575" y2="65" stroke="#C4C6CF" stroke-dasharray="4 4"></line>
+            <line x1="50" y1="110" x2="575" y2="110" stroke="#C4C6CF" stroke-dasharray="4 4"></line>
+            <!-- Axis Labels -->
+            <text x="14" y="92" fill="#43474E" font-size="11" font-family="Instrument Sans, sans-serif">El %</text>
+            <text x="275" y="178" fill="#43474E" font-size="11" font-family="Instrument Sans, sans-serif">Ultimate Tensile Strength (MPa)</text>
+            <text x="58" y="170" fill="#43474E" font-size="10" font-family="Red Hat Mono, monospace">600</text>
+            <text x="210" y="170" fill="#43474E" font-size="10" font-family="Red Hat Mono, monospace">800</text>
+            <text x="365" y="170" fill="#43474E" font-size="10" font-family="Red Hat Mono, monospace">1000</text>
+            <text x="520" y="170" fill="#43474E" font-size="10" font-family="Red Hat Mono, monospace">1200</text>
+            <!-- Similar Grade Envelopes -->
+            <ellipse cx="365" cy="78" rx="68" ry="26" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5" stroke-dasharray="3 3"></ellipse>
+            <text x="330" y="45" fill="#0C4A6E" font-size="10" font-family="Instrument Sans, sans-serif">DP980-CR Avg</text>
+            <ellipse cx="220" cy="52" rx="52" ry="22" fill="#DCFCE7" stroke="#15803D" stroke-width="1.5" stroke-dasharray="3 3"></ellipse>
+            <text x="185" y="25" fill="#14532D" font-size="10" font-family="Instrument Sans, sans-serif">DP780-Nb Avg</text>
+            <!-- Current Heat Samples -->
+            <circle cx="360" cy="82" r="6" fill="#001835"></circle>
+            <circle cx="412" cy="95" r="6" fill="#001835"></circle>
+            <circle cx="375" cy="86" r="6" fill="#001835"></circle>
+            <circle cx="328" cy="108" r="6" fill="#B45309"></circle>
+            <text x="425" y="99" fill="#001835" font-size="10" font-family="Red Hat Mono, monospace">Current Heat Tests</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 3: Well-Connected Steel Grades of Similar Alloy Composition -->
+    <section aria-label="Well-Connected Similar Alloy Steel Grades" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+      <header class="pb-gutter-sm border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">4. Well-Connected Steel Grades of Similar Alloy Composition</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Historical Tata Steel grades matched by alloy vector similarity with average mechanical properties &amp; microstructures</p>
+        </div>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">4 Connected Grade Families</span>
+      </header>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Connected Steel Grade</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Similarity</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Typical Alloy Composition (wt%)</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Avg Mechanical Properties</span></th>
+              <th class="py-gutter-sm px-gutter-md font-label text-label-sm"><span data-design-text-token="label-sm">Average Microstructure</span></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant text-body-sm">
+            <tr>
+              <td class="py-gutter-sm px-gutter-md">
+                <span class="font-label text-label-md text-light-primary block">DP980-CR (14 Linked Heats)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Ref: TSK-H25-7712</span>
+              </td>
+              <td class="py-gutter-sm px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-mono-sm">94%</span></td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm text-light-on-surface">0.14C - 2.15Mn - 0.45Si - 0.35Cr - 0.03Nb</td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm tabular-nums text-light-on-surface">YS 648 MPa • UTS 1005 MPa • El 14.5%</td>
+              <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">60% Ferrite + 32% Martensite + 8% Bainite (GS 7.8 μm)</td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-md">
+                <span class="font-label text-label-md text-light-primary block">CP1000-HD (9 Linked Heats)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Ref: TSJ-H25-4420</span>
+              </td>
+              <td class="py-gutter-sm px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">89%</span></td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm text-light-on-surface">0.13C - 2.05Mn - 0.50Si - 0.40Cr - 0.04Ti</td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm tabular-nums text-light-on-surface">YS 785 MPa • UTS 1030 MPa • El 11.2%</td>
+              <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">55% Bainite + 25% Ferrite + 20% Martensite (GS 6.2 μm)</td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-md">
+                <span class="font-label text-label-md text-light-primary block">TRIP780-Al (6 Linked Heats)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Ref: TRD-2025-IND-041</span>
+              </td>
+              <td class="py-gutter-sm px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">84%</span></td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm text-light-on-surface">0.16C - 1.90Mn - 0.40Si - 0.85Al</td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm tabular-nums text-light-on-surface">YS 515 MPa • UTS 810 MPa • El 24.0%</td>
+              <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">58% Ferrite + 28% Bainite + 14% Retained Austenite</td>
+            </tr>
+            <tr>
+              <td class="py-gutter-sm px-gutter-md">
+                <span class="font-label text-label-md text-light-primary block">DP780-Nb (18 Linked Heats)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">Ref: TSM-H25-2190</span>
+              </td>
+              <td class="py-gutter-sm px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-mono text-mono-sm">82%</span></td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm text-light-on-surface">0.11C - 1.85Mn - 0.35Si - 0.25Cr - 0.025Nb</td>
+              <td class="py-gutter-sm px-gutter-md font-mono text-mono-sm tabular-nums text-light-on-surface">YS 495 MPa • UTS 805 MPa • El 19.8%</td>
+              <td class="py-gutter-sm px-gutter-md text-light-on-surface-variant">74% Ferrite + 22% Martensite + 4% Bainite (GS 9.1 μm)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    var heatData = {
+      'TSK-H26-8841': {
+        samplesMeta: '4 Samples • PDG, MCG, PAG, TSK QA',
+        projectMeta: 'RD-2026-PA-0412',
+        cev: 'CEV (IIW): 0.562 • Chemistry Verified',
+        microBadge: 'Grain Size: 8.4 µm • Ferrite-Martensite Dual Phase',
+        ferrite: 62, martensite: 28, bainite: 10,
+        insight: 'Correlation: 2.11% Mn + 0.35% Cr hardenability yields 28% martensite (UTS 994–1062 MPa), while 0.032% Nb refines ferrite grains to 8.4 µm, sustaining 14.8% elongation.'
+      },
+      'TRD-2026-IND-089': {
+        samplesMeta: '3 Samples • PDG Induction, MCG OES/SEM',
+        projectMeta: 'POC: Idea-2026-114',
+        cev: 'CEV (IIW): 0.548 • Pilot Melt Verified',
+        microBadge: 'Grain Size: 7.1 µm • Fine Dual-Phase',
+        ferrite: 58, martensite: 34, bainite: 8,
+        insight: 'Correlation: Higher 34% martensite fraction in the 50 kg induction melt raises UTS to 1045 MPa with 7.1 µm Nb-pinned prior austenite grains.'
+      },
+      'TSJ-H26-5104': {
+        samplesMeta: '3 Samples • SCG, WJG, TSJ QA',
+        projectMeta: 'RD-2026-SC-0087',
+        cev: 'CEV (IIW): 0.145 • Ultra-Low Carbon IF-HS',
+        microBadge: 'Grain Size: 14.2 µm • Equiaxed Ferrite',
+        ferrite: 96, martensite: 0, bainite: 4,
+        insight: 'Correlation: Ultra-low carbon (0.004%) Ti-stabilized interstitial-free matrix yields 96% equiaxed ferrite with >36% total elongation for deep drawing.'
+      }
+    };
+
+    function switchHeat(id) {
+      var d = heatData[id];
+      if (!d) return;
+      document.getElementById('heat-samples-meta').textContent = d.samplesMeta;
+      document.getElementById('heat-project-meta').textContent = d.projectMeta;
+      document.getElementById('heat-cev-badge').textContent = d.cev;
+      document.getElementById('micro-summary-badge').textContent = d.microBadge;
+      document.getElementById('phase-ferrite-val').textContent = d.ferrite + '%';
+      document.getElementById('phase-ferrite-bar').style.width = d.ferrite + '%';
+      document.getElementById('phase-martensite-val').textContent = d.martensite + '%';
+      document.getElementById('phase-martensite-bar').style.width = d.martensite + '%';
+      document.getElementById('phase-bainite-val').textContent = d.bainite + '%';
+      document.getElementById('phase-bainite-bar').style.width = d.bainite + '%';
+      document.getElementById('correlation-insight').innerHTML = '<strong>Correlation:</strong> ' + d.insight.replace('Correlation: ', '');
+    }
+  </script>
+
+
+</body></html>
